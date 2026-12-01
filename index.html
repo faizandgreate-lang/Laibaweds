@@ -1,0 +1,2168 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wedding Invitation • Laiba Irfan & Mohammad Faizan Khan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Rozha+One&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            burgundyDeep: '#2B0409',
+            crimsonDark: '#4A0710',
+            crimsonRoyal: '#6B0B17',
+            crimsonVelvet: '#801322',
+            goldAntique: '#C59B27',
+            goldBright: '#E5C158',
+            goldMuted: '#9E7816',
+            creamPaper: '#FAF4E8',
+            creamWarm: '#F4EAD5',
+            bronzeText: '#5C4033',
+          },
+          fontFamily: {
+            display: ['"Cinzel Decorative"', '"Rozha One"', '"Amiri"', 'serif'],
+            serif: ['"Cormorant Garamond"', '"Noto Serif Devanagari"', '"Amiri"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '"Noto Serif Devanagari"', 'sans-serif'],
+            arabic: ['"Amiri"', '"Noto Nastaliq Urdu"', 'serif'],
+            urdu: ['"Noto Nastaliq Urdu"', '"Amiri"', 'serif'],
+            hindi: ['"Noto Serif Devanagari"', 'serif'],
+          },
+          backgroundImage: {
+            'gold-gradient': 'linear-gradient(135deg, #9E7816 0%, #E5C158 50%, #B88A1E 100%)',
+            'crimson-gradient': 'linear-gradient(135deg, #4A0710 0%, #801322 50%, #590913 100%)',
+            'cream-cardstock': 'linear-gradient(180deg, #FDF9F1 0%, #F4EAD5 100%)',
+          },
+          animation: {
+            'spin-slow': 'spin 80s linear infinite',
+            'pulse-glow': 'pulseGlow 3.6s ease-in-out infinite',
+            'float-gentle': 'floatGentle 5s ease-in-out infinite',
+          },
+          keyframes: {
+            pulseGlow: {
+              '0%, 100%': { opacity: '0.78', transform: 'scale(1)' },
+              '50%': { opacity: '1', transform: 'scale(1.03)' },
+            },
+            floatGentle: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-7px)' },
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #2B0409;
+      color: #4A0710;
+      overflow-x: hidden;
+    }
+
+    /* Language-specific typography helpers */
+    html[lang="hi"] .lang-display {
+      font-family: "Rozha One", "Noto Serif Devanagari", serif;
+      letter-spacing: 0.01em;
+    }
+    html[lang="hi"] .lang-serif {
+      font-family: "Noto Serif Devanagari", "Cormorant Garamond", serif;
+    }
+    html[lang="ur"] .lang-display {
+      font-family: "Noto Nastaliq Urdu", "Amiri", serif;
+      line-height: 1.85;
+      letter-spacing: 0;
+    }
+    html[lang="ur"] .lang-serif {
+      font-family: "Noto Nastaliq Urdu", "Amiri", serif;
+      line-height: 2;
+    }
+    html[lang="ur"] .lang-badge {
+      letter-spacing: 0.04em !important;
+      font-family: "Noto Nastaliq Urdu", "Amiri", serif;
+      line-height: 1.7;
+    }
+
+    /* Royal Crimson & Gold Foil Shimmer Text */
+    .gold-foil {
+      background: linear-gradient(
+        120deg,
+        #8F6910 0%,
+        #D9B243 26%,
+        #9E7816 50%,
+        #E8C65F 74%,
+        #7D5A0B 100%
+      );
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shineGold 6.5s linear infinite;
+    }
+
+    .crimson-foil {
+      background: linear-gradient(
+        135deg,
+        #4A0710 0%,
+        #8A1525 45%,
+        #540812 100%
+      );
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    @keyframes shineGold {
+      to {
+        background-position: 200% center;
+      }
+    }
+
+    /* Tactile Cotton Paper Grain Overlay */
+    .paper-grain-overlay {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 35;
+      opacity: 0.055;
+      mix-blend-mode: multiply;
+    }
+
+    /* Warm Ivory Cream Archival Cotton Cardstock */
+    .cream-cotton-card {
+      position: relative;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(229, 193, 88, 0.14) 0%, transparent 65%),
+        linear-gradient(180deg, #FDF9F1 0%, #F5EBD6 100%);
+      border: 1.5px solid rgba(197, 155, 39, 0.65);
+      box-shadow:
+        0 24px 55px rgba(20, 2, 5, 0.55),
+        0 6px 18px rgba(74, 7, 16, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9),
+        inset 0 0 32px rgba(197, 155, 39, 0.12);
+      color: #4A0710;
+    }
+
+    .cream-cotton-card::before {
+      content: '';
+      position: absolute;
+      inset: 7px;
+      border: 1px solid rgba(197, 155, 39, 0.42);
+      border-radius: inherit;
+      pointer-events: none;
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #2B0409;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C59B27;
+      border-radius: 9999px;
+    }
+
+    /* Soundwave bars animation */
+    .eq-bar {
+      animation: eqBounce 1.1s ease-in-out infinite alternate;
+    }
+    .eq-bar:nth-child(2) { animation-delay: 0.25s; }
+    .eq-bar:nth-child(3) { animation-delay: 0.5s; }
+    .eq-bar:nth-child(4) { animation-delay: 0.15s; }
+
+    @keyframes eqBounce {
+      0% { height: 4px; }
+      100% { height: 15px; }
+    }
+
+    /* ========================================================= */
+    /* REALISTIC PHYSICAL 3D WEDDING ENVELOPE & CARD REVEAL      */
+    /* ========================================================= */
+    #envelopeOverlay {
+      perspective: 2400px;
+      will-change: opacity;
+    }
+
+    #envelopeOverlay.hidden-overlay {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .envelope-stage-wrapper {
+      transform-style: preserve-3d;
+      will-change: transform, opacity;
+      overflow: visible;
+    }
+
+    .envelope-idle-float {
+      animation: envelopeFloat 6s ease-in-out infinite;
+    }
+
+    @keyframes envelopeFloat {
+      0%, 100% { transform: translate3d(0, 0px, 0) rotateX(0deg) rotateY(0deg); }
+      50% { transform: translate3d(0, -6px, 0) rotateX(1deg) rotateY(-0.8deg); }
+    }
+
+    /* Realistic Velvet Crimson Envelope Shell */
+    .crimson-envelope-body {
+      background: linear-gradient(165deg, #78101E 0%, #570914 55%, #3B040B 100%);
+      box-shadow:
+        0 35px 85px rgba(10, 1, 2, 0.88),
+        0 10px 25px rgba(0, 0, 0, 0.6),
+        0 0 0 1.5px rgba(229, 193, 88, 0.55);
+    }
+
+    /* Deep Shadowed Inner Pocket Cavity */
+    .envelope-inner-cavity {
+      background: linear-gradient(180deg, #1E0205 0%, #3A040B 60%, #4E0711 100%);
+      box-shadow: inset 0 14px 30px rgba(0, 0, 0, 0.85);
+    }
+
+    /* 3D Top Triangular Flap with Realistic Paper Crease & Gold-Foil Liner */
+    .envelope-top-flap {
+      transform-origin: top center;
+      transform-style: preserve-3d;
+      z-index: 26;
+      will-change: transform;
+      filter: drop-shadow(0 8px 14px rgba(15, 1, 3, 0.65));
+    }
+
+    .envelope-flap-front,
+    .envelope-flap-back {
+      position: absolute;
+      inset: 0;
+      clip-path: polygon(0 0, 100% 0, 50% 56%);
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      border-top-left-radius: 1rem;
+      border-top-right-radius: 1rem;
+    }
+
+    .envelope-flap-front {
+      background:
+        radial-gradient(circle at 50% 0%, #9E1A2C 0%, #6D0E1B 68%, #4A0710 100%);
+    }
+
+    /* Ornate Antique Gold-Foil Inner Liner Revealed When Flap Opens */
+    .envelope-flap-back {
+      transform: rotateX(180deg);
+      background:
+        radial-gradient(circle at 50% 72%, #FCE89C 0%, #D9B041 55%, #A37812 100%);
+      box-shadow: inset 0 -10px 22px rgba(74, 7, 16, 0.38);
+    }
+
+    /* Warm Ivory Cream Archival Card Tucked Inside Pocket */
+    .envelope-sliding-card {
+      background:
+        radial-gradient(circle at 50% 0%, rgba(229, 193, 88, 0.18) 0%, transparent 70%),
+        linear-gradient(180deg, #FFFDF9 0%, #F4EAD5 100%);
+      color: #4A0710;
+      border: 1.5px solid #C59B27;
+      box-shadow:
+        0 14px 36px rgba(15, 1, 3, 0.65),
+        inset 0 0 0 4px #FAF4E8,
+        inset 0 0 0 5px rgba(197, 155, 39, 0.55);
+      transform: translate3d(0, 14px, 0) scale(0.95);
+      opacity: 0;
+      visibility: hidden;
+      z-index: 15;
+      will-change: transform, opacity;
+    }
+
+    /* Front Pocket V-Fold Mask (Clips bottom of card cleanly while letting top slide out!) */
+    .envelope-front-pocket-mask {
+      position: absolute;
+      inset: 0;
+      border-radius: 1rem;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 20;
+    }
+
+    /* Realistic 3D Antique Gold Wax Seal */
+    .royal-wax-seal {
+      background: radial-gradient(circle at 30% 26%, #FFF1B8 0%, #E5C158 32%, #B58719 72%, #7D5909 100%);
+      box-shadow:
+        0 12px 26px rgba(22, 2, 5, 0.78),
+        inset 0 2px 5px rgba(255, 252, 232, 0.88),
+        inset 0 -3px 7px rgba(82, 55, 4, 0.85),
+        0 0 0 3px rgba(229, 193, 88, 0.42);
+      transition: transform 0.3s ease;
+      will-change: transform, opacity;
+    }
+
+    .royal-wax-seal:hover {
+      transform: translate3d(-50%, -50%, 0) scale(1.06);
+    }
+
+    /* Main Card Seamless Entrance */
+    #mainInvitationWrapper {
+      will-change: transform, opacity;
+    }
+
+    #mainInvitationWrapper.card-entering {
+      opacity: 0;
+      transform: scale(0.84) translate3d(0, -18px, 0);
+    }
+
+    /* ========================================================= */
+    /* 3D ISLAMIC GEOMETRIC & CELESTIAL DEPTH BACKGROUND         */
+    /* ========================================================= */
+    .bg-3d-stage {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      perspective: 1300px;
+      overflow: hidden;
+    }
+
+    .bg-3d-parallax-plane {
+      position: absolute;
+      inset: -8%;
+      transform-style: preserve-3d;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    .islamic-mandala-ring-outer {
+      animation: orbitSpinCW 110s linear infinite;
+    }
+
+    .islamic-mandala-ring-inner {
+      animation: orbitSpinCCW 75s linear infinite;
+    }
+
+    @keyframes orbitSpinCW {
+      0% { transform: translate(-50%, -50%) rotateX(56deg) rotateY(-12deg) rotateZ(0deg); }
+      100% { transform: translate(-50%, -50%) rotateX(56deg) rotateY(-12deg) rotateZ(360deg); }
+    }
+
+    @keyframes orbitSpinCCW {
+      0% { transform: translate(-50%, -50%) rotateX(48deg) rotateY(14deg) rotateZ(360deg); }
+      100% { transform: translate(-50%, -50%) rotateX(48deg) rotateY(14deg) rotateZ(0deg); }
+    }
+
+    /* ========================================================= */
+    /* 3D PERSPECTIVE CARD-FLIP & GOLD LIGHT SHEEN FOR DU'A      */
+    /* ========================================================= */
+    .dua-3d-perspective {
+      perspective: 1400px;
+    }
+
+    .dua-3d-card {
+      transform-style: preserve-3d;
+      transition: transform 0.65s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.65s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .dua-3d-card.flip-turn-out {
+      transform: rotateY(90deg) rotateX(6deg) scale(0.95);
+    }
+
+    .dua-3d-card.flip-turn-in {
+      transform: rotateY(-90deg) rotateX(-6deg) scale(0.95);
+      transition: none;
+    }
+
+    /* Specular Gold Light Sheen Sweep */
+    .dua-gold-sheen {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(
+        115deg,
+        transparent 20%,
+        rgba(229, 193, 88, 0.22) 45%,
+        rgba(255, 250, 230, 0.55) 50%,
+        rgba(229, 193, 88, 0.22) 55%,
+        transparent 80%
+      );
+      transform: translateX(-140%);
+      z-index: 20;
+    }
+
+    .dua-gold-sheen.sweep-active {
+      animation: goldSheenSweep 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes goldSheenSweep {
+      0% { transform: translateX(-140%); }
+      100% { transform: translateX(140%); }
+    }
+
+    @keyframes duaWarmGlow {
+      0% {
+        box-shadow: 0 24px 55px rgba(20, 2, 5, 0.55), 0 0 0 0 rgba(229, 193, 88, 0.65);
+      }
+      50% {
+        box-shadow: 0 24px 60px rgba(20, 2, 5, 0.6), 0 0 42px 12px rgba(229, 193, 88, 0.42);
+      }
+      100% {
+        box-shadow: 0 24px 55px rgba(20, 2, 5, 0.55), 0 0 0 0 rgba(229, 193, 88, 0);
+      }
+    }
+
+    .dua-card-pulse {
+      animation: duaWarmGlow 0.95s ease-out;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-crimsonRoyal selection:text-creamPaper overflow-hidden">
+
+  <!-- SVG Cotton Paper Grain Overlay -->
+  <svg class="paper-grain-overlay w-full h-full" xmlns="http://www.w3.org/2000/svg">
+    <filter id="cottonPaperFilter">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="saturate" values="0" />
+    </filter>
+    <rect width="100%" height="100%" filter="url(#cottonPaperFilter)" />
+  </svg>
+
+  <!-- ========================================================= -->
+  <!-- 0. MULTI-STAGE 3D CRIMSON & GOLD ENVELOPE ENTRANCE        -->
+  <!-- ========================================================= -->
+  <div
+    id="envelopeOverlay"
+    class="fixed inset-0 z-50 flex flex-col items-center justify-center px-4 bg-[radial-gradient(circle_at_50%_40%,#570A14_0%,#2B0409_75%,#190205_100%)] select-none"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Royal Wedding Invitation Envelope"
+  >
+    <!-- Soft Ambient Golden Halo Behind Envelope -->
+    <div class="absolute w-[340px] h-[340px] sm:w-[520px] sm:h-[520px] rounded-full bg-goldBright/15 blur-3xl pointer-events-none"></div>
+
+    <!-- Envelope Top Header -->
+    <div id="envelopeHeaderPrompt" class="text-center mb-8 sm:mb-10 relative z-10 transition-opacity duration-500">
+      <p class="font-arabic text-2xl sm:text-3xl text-goldBright mb-1.5 drop-shadow-[0_2px_10px_rgba(229,193,88,0.35)]" dir="rtl" lang="ar">
+        بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم
+      </p>
+      <p data-i18n="envHeader" class="lang-badge text-[11px] sm:text-xs uppercase tracking-[0.32em] text-creamWarm/90 font-medium">
+        Royal Nikah Invitation
+      </p>
+    </div>
+
+    <!-- 3D Envelope Stage Container -->
+    <div
+      id="envelopeStageWrapper"
+      class="envelope-stage-wrapper envelope-idle-float relative w-full max-w-[360px] sm:max-w-[480px] aspect-[1.48/1] rounded-2xl crimson-envelope-body cursor-pointer"
+    >
+      <!-- Inner Dark Crimson Velvet Cavity (Shown when flap lifts) -->
+      <div class="envelope-inner-cavity absolute inset-x-2 top-1.5 bottom-2 rounded-xl pointer-events-none z-[4]"></div>
+
+      <!-- Subtle Embossed Islamic Geometric Watermark Inside Cavity -->
+      <svg class="absolute inset-0 w-full h-full text-goldBright/15 pointer-events-none z-[6]" viewBox="0 0 400 280" fill="none">
+        <circle cx="200" cy="140" r="105" stroke="currentColor" stroke-width="0.8" stroke-dasharray="3 3"/>
+        <polygon points="200,36 230,110 304,140 230,170 200,244 170,170 96,140 170,110" stroke="currentColor" stroke-width="0.9"/>
+        <polygon points="200,36 230,110 304,140 230,170 200,244 170,170 96,140 170,110" stroke="currentColor" stroke-width="0.9" transform="rotate(45 200 140)"/>
+      </svg>
+
+      <!-- Warm Ivory Cream Invitation Card Inside the Crimson Pocket (Slides Out Unclipped!) -->
+      <div id="envelopeSlidingCard" class="envelope-sliding-card absolute inset-x-5 top-3 bottom-3 rounded-xl p-4 sm:p-6 flex flex-col items-center justify-start text-center">
+        <div class="w-full h-full rounded-lg p-3 sm:p-4 flex flex-col items-center justify-center">
+          <p class="font-arabic text-base sm:text-xl text-crimsonRoyal mb-1" dir="rtl" lang="ar">
+            بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم
+          </p>
+          <span data-i18n="envSaveDate" class="lang-badge text-[9px] sm:text-[10px] uppercase tracking-[0.26em] text-goldMuted font-semibold">
+            Save The Date • 10 Jan 2027
+          </span>
+          <h2 data-i18n="envCoupleShort" class="lang-display font-display text-xl sm:text-3xl font-bold text-crimsonDark mt-1.5 leading-tight">
+            Laiba &amp; Faizan
+          </h2>
+          <p data-i18n="envHonour" class="lang-serif font-serif italic text-xs sm:text-base text-bronzeText mt-1.5">
+            Request the honour of your presence
+          </p>
+        </div>
+      </div>
+
+      <!-- Front Pocket Folds (Left, Right, Bottom V-Pocket + Gold Trim) -->
+      <div class="envelope-front-pocket-mask">
+        <!-- Left Crimson Velvet Flap -->
+        <div
+          class="absolute inset-0"
+          style="
+            clip-path: polygon(0 0, 54% 52%, 0 100%);
+            background: linear-gradient(125deg, #7E1322 0%, #4E0711 100%);
+          "
+        ></div>
+        <!-- Right Crimson Velvet Flap -->
+        <div
+          class="absolute inset-0"
+          style="
+            clip-path: polygon(100% 0, 46% 52%, 100% 100%);
+            background: linear-gradient(235deg, #7E1322 0%, #4E0711 100%);
+          "
+        ></div>
+        <!-- Bottom Crimson Velvet Pocket Fold with Realistic Top Crease Shadow -->
+        <div
+          class="absolute inset-0"
+          style="
+            clip-path: polygon(0 100%, 50% 44%, 100% 100%);
+            background: linear-gradient(0deg, #45060E 0%, #831424 100%);
+            filter: drop-shadow(0 -6px 10px rgba(15, 1, 3, 0.55));
+          "
+        ></div>
+        <!-- Crisp Gold Foil Seam Lines Along Pocket Folds -->
+        <svg class="absolute inset-0 w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+          <polyline points="0,0 50,50 100,0" fill="none" stroke="rgba(229, 193, 88, 0.25)" stroke-width="0.4" />
+          <polyline points="0,100 50,44 100,100" fill="none" stroke="rgba(229, 193, 88, 0.72)" stroke-width="0.65" />
+          <rect x="1.8" y="2.5" width="96.4" height="95" rx="4" fill="none" stroke="rgba(229, 193, 88, 0.45)" stroke-width="0.5" />
+        </svg>
+      </div>
+
+      <!-- Top Triangular Flap with Dual-Sided Crimson Front & Ornate Gold-Foil Back Liner -->
+      <div id="envelopeTopFlap" class="envelope-top-flap absolute inset-0 rounded-t-2xl pointer-events-none">
+        <!-- Front Crimson Velvet Side -->
+        <div class="envelope-flap-front">
+          <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <polyline points="0,0 50,56 100,0" fill="none" stroke="rgba(229, 193, 88, 0.88)" stroke-width="0.85" />
+          </svg>
+        </div>
+        <!-- Back Metallic Antique Gold-Foil Inner Liner -->
+        <div class="envelope-flap-back">
+          <svg class="w-full h-full text-crimsonRoyal/35" viewBox="0 0 200 140" fill="none">
+            <polygon points="100,6 116,42 152,58 116,74 100,110 84,74 48,58 84,42" stroke="currentColor" stroke-width="1"/>
+            <polygon points="100,6 116,42 152,58 116,74 100,110 84,74 48,58 84,42" stroke="currentColor" stroke-width="1" transform="rotate(45 100 58)"/>
+            <circle cx="100" cy="58" r="36" stroke="currentColor" stroke-width="0.8" stroke-dasharray="3 3"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- 3D Antique Gold Wax Seal with Interlocking 'L & F' Crest -->
+      <button
+        id="waxSealBtn"
+        type="button"
+        aria-label="Tap Seal to Open Invitation"
+        class="royal-wax-seal absolute left-1/2 top-[54%] -translate-x-1/2 -translate-y-1/2 w-20 h-20 sm:w-24 sm:h-24 rounded-full z-30 flex items-center justify-center cursor-pointer focus:outline-none focus:ring-2 focus:ring-goldBright"
+      >
+        <div class="w-16 h-16 sm:w-[76px] sm:h-[76px] rounded-full border border-[#6E4D08]/65 flex flex-col items-center justify-center shadow-inner">
+          <span class="font-display text-lg sm:text-xl font-bold text-[#4A0710] tracking-tighter drop-shadow-[0_1px_0_rgba(255,248,214,0.85)]">
+            L<span class="font-serif italic text-sm mx-0.5">&amp;</span>F
+          </span>
+          <span class="text-[7px] uppercase tracking-[0.22em] text-[#5C3D06] font-bold mt-0.5">
+            2027
+          </span>
+        </div>
+      </button>
+    </div>
+
+    <!-- Interactive Tap Prompt Below Envelope -->
+    <div id="envelopeFooterPrompt" class="mt-8 sm:mt-9 text-center relative z-10 transition-opacity duration-500">
+      <button
+        id="openEnvelopeTextBtn"
+        type="button"
+        class="inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full border border-goldBright/60 bg-crimsonDark/85 hover:bg-crimsonRoyal text-goldBright text-xs sm:text-sm uppercase tracking-[0.24em] font-medium shadow-lg transition-all animate-pulse-glow cursor-pointer"
+      >
+        <span data-i18n="envTapPrompt" class="lang-badge">Tap Seal to Open Invitation</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Rich Velvety Burgundy-Crimson Ambient Backdrop -->
+  <div class="fixed inset-0 pointer-events-none z-0 bg-[radial-gradient(circle_at_50%_20%,rgba(128,19,34,0.52)_0%,rgba(74,7,16,0.88)_55%,rgba(43,4,9,0.99)_100%)]"></div>
+
+  <!-- 3D Islamic Geometric Rub el Hizb & Mughal Arch Depth Background -->
+  <div class="bg-3d-stage" aria-hidden="true">
+    <div id="bg3dParallaxPlane" class="bg-3d-parallax-plane">
+      <!-- Subtle Mughal / Mehrab Royal Gold Arch Frame -->
+      <svg class="absolute inset-x-0 top-0 mx-auto w-[96vw] max-w-5xl h-[92vh] text-goldBright/[0.08]" viewBox="0 0 800 900" fill="none" preserveAspectRatio="none">
+        <path d="M40 900 V280 C40 160, 240 110, 400 28 C560 110, 760 160, 760 280 V900" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M62 900 V290 C62 180, 250 132, 400 54 C550 132, 738 180, 738 290 V900" stroke="currentColor" stroke-width="0.9" stroke-dasharray="6 6"/>
+      </svg>
+
+      <!-- Outer Tilted 3D Islamic 8-Pointed Rub el Hizb Star Mandala -->
+      <svg class="islamic-mandala-ring-outer absolute left-1/2 top-1/2 w-[780px] h-[780px] sm:w-[1050px] sm:h-[1050px] text-goldBright/[0.11]" viewBox="0 0 400 400" fill="none">
+        <circle cx="200" cy="200" r="192" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 6"/>
+        <circle cx="200" cy="200" r="172" stroke="currentColor" stroke-width="0.6"/>
+        <rect x="64" y="64" width="272" height="272" stroke="currentColor" stroke-width="0.9"/>
+        <rect x="64" y="64" width="272" height="272" stroke="currentColor" stroke-width="0.9" transform="rotate(45 200 200)"/>
+        <polygon points="200,12 248,152 388,200 248,248 200,388 152,248 12,200 152,152" stroke="currentColor" stroke-width="0.8"/>
+        <polygon points="200,12 248,152 388,200 248,248 200,388 152,248 12,200 152,152" stroke="currentColor" stroke-width="0.8" transform="rotate(22.5 200 200)"/>
+      </svg>
+
+      <!-- Inner Counter-Rotating 3D Islamic Khatam Star Mandala -->
+      <svg class="islamic-mandala-ring-inner absolute left-1/2 top-1/2 w-[520px] h-[520px] sm:w-[720px] sm:h-[720px] text-goldBright/[0.13]" viewBox="0 0 400 400" fill="none">
+        <circle cx="200" cy="200" r="185" stroke="currentColor" stroke-width="0.8"/>
+        <circle cx="200" cy="200" r="145" stroke="currentColor" stroke-width="0.7" stroke-dasharray="2 5"/>
+        <polygon points="200,25 240,160 375,200 240,240 200,375 160,240 25,200 160,160" stroke="currentColor" stroke-width="1"/>
+        <polygon points="200,25 240,160 375,200 240,240 200,375 160,240 25,200 160,160" stroke="currentColor" stroke-width="1" transform="rotate(45 200 200)"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Ambient 3D Floating Golden Bokeh & Islamic Star Particles Canvas -->
+  <canvas id="particleCanvas" class="fixed inset-0 pointer-events-none z-0"></canvas>
+
+  <!-- Floating Top Utility Controls (Trilingual Switcher, Replay Envelope, Ambient Melody) -->
+  <div class="fixed top-3.5 inset-x-3.5 sm:top-4 sm:inset-x-5 z-[60] flex items-center justify-between gap-2 pointer-events-none">
+    <!-- Trilingual Switcher Pill (English / हिन्दी / اردو) -->
+    <div
+      role="group"
+      aria-label="Language Switcher"
+      class="pointer-events-auto inline-flex items-center p-1 rounded-full bg-creamPaper/95 border border-goldAntique/75 shadow-lg backdrop-blur-md"
+    >
+      <button
+        type="button"
+        data-lang-btn="en"
+        onclick="setLanguage('en')"
+        class="lang-pill px-2.5 py-1 sm:px-3 sm:py-1.5 rounded-full text-[11px] font-bold tracking-wider uppercase transition-all duration-300 bg-crimsonRoyal text-goldBright shadow-sm cursor-pointer"
+      >
+        EN
+      </button>
+      <button
+        type="button"
+        data-lang-btn="hi"
+        onclick="setLanguage('hi')"
+        class="lang-pill px-2.5 py-1 sm:px-3 sm:py-1.5 rounded-full text-xs font-semibold font-hindi transition-all duration-300 text-crimsonDark hover:text-crimsonRoyal cursor-pointer"
+      >
+        हिन्दी
+      </button>
+      <button
+        type="button"
+        data-lang-btn="ur"
+        onclick="setLanguage('ur')"
+        class="lang-pill px-2.5 py-1 sm:px-3 sm:py-1.5 rounded-full text-xs font-semibold font-urdu leading-none transition-all duration-300 text-crimsonDark hover:text-crimsonRoyal cursor-pointer"
+      >
+        اردو
+      </button>
+    </div>
+
+    <!-- Right Controls: Replay Envelope & Ambient Melody -->
+    <div class="pointer-events-auto flex items-center gap-2">
+      <!-- Replay Envelope Button -->
+      <button
+        id="replayEnvelopeBtn"
+        type="button"
+        aria-label="Replay Envelope Animation"
+        class="group flex items-center gap-1.5 px-3 py-2 sm:px-3.5 sm:py-2 rounded-full bg-creamPaper/95 border border-goldAntique/70 text-crimsonDark hover:bg-creamWarm hover:border-crimsonRoyal transition-all duration-300 shadow-lg backdrop-blur-md active:scale-95 cursor-pointer"
+      >
+        <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-crimsonRoyal transition-transform duration-500 group-hover:-rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+        </svg>
+        <span data-i18n="btnEnvelope" class="lang-badge text-[11px] font-semibold tracking-wider uppercase text-crimsonDark hidden sm:inline">Envelope</span>
+      </button>
+
+      <!-- Ambient Music Toggle -->
+      <button
+        id="musicToggleBtn"
+        type="button"
+        aria-label="Toggle Ambient Wedding Melody"
+        class="flex items-center gap-1.5 px-3 py-2 sm:px-3.5 sm:py-2 rounded-full bg-creamPaper/95 border border-goldAntique/70 text-crimsonDark hover:bg-creamWarm hover:border-crimsonRoyal transition-all duration-300 shadow-lg backdrop-blur-md active:scale-95 cursor-pointer"
+      >
+        <div id="musicIconMuted" class="flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-crimsonRoyal" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75L19.5 12m0 0l2.25 2.25M19.5 12l2.25-2.25M19.5 12l-2.25 2.25m-10.5-6l4.72-4.72a.75.75 0 011.28.531V19.94a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.506-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.395C2.806 8.757 3.63 8.25 4.51 8.25H6.75z" />
+          </svg>
+          <span data-i18n="btnMelody" class="lang-badge text-[11px] font-semibold tracking-wider uppercase text-crimsonDark">Melody</span>
+        </div>
+        <div id="musicIconPlaying" class="hidden items-center gap-2">
+          <div class="flex items-end gap-[2px] h-3.5 w-4 justify-center">
+            <span class="eq-bar w-[2px] bg-crimsonRoyal rounded-full"></span>
+            <span class="eq-bar w-[2px] bg-crimsonRoyal rounded-full"></span>
+            <span class="eq-bar w-[2px] bg-crimsonRoyal rounded-full"></span>
+            <span class="eq-bar w-[2px] bg-crimsonRoyal rounded-full"></span>
+          </div>
+          <span data-i18n="btnPlaying" class="lang-badge text-[11px] font-semibold tracking-wider uppercase text-crimsonRoyal">Playing</span>
+        </div>
+      </button>
+    </div>
+  </div>
+
+  <!-- Toast Notification Banner -->
+  <div
+    id="toastBanner"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-full bg-creamPaper border border-goldAntique text-crimsonDark text-xs sm:text-sm font-semibold tracking-wide shadow-2xl backdrop-blur-md opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-2.5 whitespace-nowrap"
+  >
+    <span class="w-2 h-2 rounded-full bg-crimsonRoyal animate-ping"></span>
+    <span id="toastMessage">Ambient wedding harp melody enabled</span>
+  </div>
+
+  <!-- MAIN INVITATION CONTENT WRAPPER -->
+  <main id="mainInvitationWrapper" class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 md:px-8 pt-16 sm:pt-20 pb-12 card-entering">
+
+    <!-- ========================================================= -->
+    <!-- 1. HERO / MAIN CREAM COTTON INVITATION CARD               -->
+    <!-- ========================================================= -->
+    <section class="relative mb-10 sm:mb-14">
+      <div class="cream-cotton-card rounded-[2rem] px-5 py-10 sm:px-10 sm:py-14 md:px-14 md:py-16 text-center overflow-hidden">
+
+        <!-- Rotating Islamic Geometric Mandala Watermark in Soft Gold -->
+        <div class="absolute inset-0 flex items-center justify-center pointer-events-none overflow-hidden opacity-15">
+          <svg class="w-[340px] h-[340px] sm:w-[500px] sm:h-[500px] md:w-[600px] md:h-[600px] text-goldMuted animate-spin-slow" viewBox="0 0 400 400" fill="none">
+            <g stroke="currentColor" stroke-width="0.7">
+              <circle cx="200" cy="200" r="190" stroke-dasharray="4 4"/>
+              <circle cx="200" cy="200" r="165"/>
+              <circle cx="200" cy="200" r="130" stroke-dasharray="2 6"/>
+              <polygon points="200,15 245,155 385,200 245,245 200,385 155,245 15,200 155,155"/>
+              <polygon points="200,15 245,155 385,200 245,245 200,385 155,245 15,200 155,155" transform="rotate(22.5 200 200)"/>
+              <polygon points="200,15 245,155 385,200 245,245 200,385 155,245 15,200 155,155" transform="rotate(45 200 200)"/>
+              <polygon points="200,15 245,155 385,200 245,245 200,385 155,245 15,200 155,155" transform="rotate(67.5 200 200)"/>
+              <rect x="85" y="85" width="230" height="230" transform="rotate(45 200 200)"/>
+              <rect x="85" y="85" width="230" height="230"/>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Embossed Corner Gold Flourishes -->
+        <svg class="w-10 h-10 sm:w-12 sm:h-12 text-goldAntique/70 absolute top-4 left-4 pointer-events-none" viewBox="0 0 32 32" fill="none">
+          <path d="M2 20V4C2 2.89543 2.89543 2 4 2H20M2 11H11V2" stroke="currentColor" stroke-width="1.3"/>
+        </svg>
+        <svg class="w-10 h-10 sm:w-12 sm:h-12 text-goldAntique/70 absolute top-4 right-4 rotate-90 pointer-events-none" viewBox="0 0 32 32" fill="none">
+          <path d="M2 20V4C2 2.89543 2.89543 2 4 2H20M2 11H11V2" stroke="currentColor" stroke-width="1.3"/>
+        </svg>
+        <svg class="w-10 h-10 sm:w-12 sm:h-12 text-goldAntique/70 absolute bottom-4 left-4 -rotate-90 pointer-events-none" viewBox="0 0 32 32" fill="none">
+          <path d="M2 20V4C2 2.89543 2.89543 2 4 2H20M2 11H11V2" stroke="currentColor" stroke-width="1.3"/>
+        </svg>
+        <svg class="w-10 h-10 sm:w-12 sm:h-12 text-goldAntique/70 absolute bottom-4 right-4 rotate-180 pointer-events-none" viewBox="0 0 32 32" fill="none">
+          <path d="M2 20V4C2 2.89543 2.89543 2 4 2H20M2 11H11V2" stroke="currentColor" stroke-width="1.3"/>
+        </svg>
+
+        <!-- Bismillah Calligraphic Header -->
+        <div class="relative z-10 mb-5 sm:mb-6">
+          <p class="font-arabic text-2xl sm:text-3xl md:text-4xl text-crimsonRoyal tracking-wide drop-shadow-[0_1px_1px_rgba(197,155,39,0.3)]" dir="rtl" lang="ar">
+            بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم
+          </p>
+          <p data-i18n="bismillahSub" class="lang-badge text-[11px] sm:text-xs uppercase tracking-[0.24em] text-bronzeText mt-2 font-medium">
+            In the name of Allah, the Most Gracious, the Most Merciful
+          </p>
+        </div>
+
+        <!-- Ornamental Crimson & Gold Divider -->
+        <div class="relative z-10 flex items-center justify-center gap-3 my-3 w-48 sm:w-64 mx-auto">
+          <span class="h-[1px] flex-1 bg-gradient-to-r from-transparent to-goldAntique"></span>
+          <svg class="w-4 h-4 text-crimsonRoyal" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/>
+          </svg>
+          <span class="h-[1px] flex-1 bg-gradient-to-l from-transparent to-goldAntique"></span>
+        </div>
+
+        <!-- Invitation Eyebrow & Host Note -->
+        <div class="relative z-10 mt-4 mb-5">
+          <span data-i18n="togetherBadge" class="lang-badge inline-block px-4 py-1 rounded-full bg-crimsonRoyal text-creamPaper text-[11px] sm:text-xs uppercase tracking-[0.3em] font-semibold shadow-sm">
+            Together With Their Families
+          </span>
+          <p data-i18n="hostPleasure" class="lang-serif font-serif italic text-lg sm:text-xl text-bronzeText mt-4 max-w-lg mx-auto leading-relaxed">
+            Request the pleasure of your company at the wedding celebrations of
+          </p>
+        </div>
+
+        <!-- Couple Names & Parentage -->
+        <div class="relative z-10 my-4 sm:my-6 w-full">
+          <!-- Bride -->
+          <div class="mb-3 sm:mb-4">
+            <h1 data-i18n="brideName" class="lang-display font-display text-3xl sm:text-5xl md:text-6xl font-bold tracking-wide crimson-foil leading-tight">
+              Laiba Irfan
+            </h1>
+            <p class="lang-serif font-serif text-lg sm:text-xl text-bronzeText mt-1.5 tracking-wide">
+              <span data-i18n="daughterOf">Daughter of</span>
+              <span data-i18n="brideFather" class="text-crimsonDark font-bold">Mr. Mohammad Irfan</span>
+            </p>
+          </div>
+
+          <!-- Ornamental Crimson & Gold 'Weds' Crest -->
+          <div class="my-4 sm:my-5 flex items-center justify-center gap-4">
+            <span class="h-[1px] w-14 sm:w-24 bg-gradient-to-r from-transparent via-goldAntique to-crimsonRoyal"></span>
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-2 border-goldAntique bg-crimsonRoyal flex items-center justify-center shadow-md">
+              <span data-i18n="wedsWord" class="lang-serif font-serif italic text-lg sm:text-2xl text-goldBright">weds</span>
+            </div>
+            <span class="h-[1px] w-14 sm:w-24 bg-gradient-to-l from-transparent via-goldAntique to-crimsonRoyal"></span>
+          </div>
+
+          <!-- Groom -->
+          <div class="mt-3 sm:mt-4">
+            <h2 data-i18n="groomName" class="lang-display font-display text-3xl sm:text-5xl md:text-6xl font-bold tracking-wide crimson-foil leading-tight">
+              Mohammad Faizan Khan
+            </h2>
+            <p class="lang-serif font-serif text-lg sm:text-xl text-bronzeText mt-1.5 tracking-wide">
+              <span data-i18n="sonOf">Son of</span>
+              <span data-i18n="groomFather" class="text-crimsonDark font-bold">Mr. Mohammad Aslam Khan</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Wedding Date & City Banner -->
+        <div class="relative z-10 mt-6 sm:mt-8">
+          <div class="inline-flex flex-col sm:flex-row items-center gap-2 sm:gap-4 px-7 py-3 rounded-2xl sm:rounded-full bg-crimsonDark text-creamPaper border border-goldBright/60 shadow-md">
+            <span data-i18n="weddingDatesBanner" class="lang-serif font-serif text-lg sm:text-xl font-semibold tracking-wider text-goldBright">
+              8 &amp; 10 January 2027
+            </span>
+            <span class="hidden sm:inline text-goldBright">&bull;</span>
+            <span data-i18n="weddingCityBanner" class="lang-badge text-xs sm:text-sm uppercase tracking-[0.22em] text-creamWarm">
+              Kanpur, Uttar Pradesh, India
+            </span>
+          </div>
+        </div>
+
+        <!-- Scroll Cue -->
+        <div class="relative z-10 mt-8">
+          <a href="#events" aria-label="Scroll to Wedding Celebrations" class="inline-flex flex-col items-center gap-1 text-crimsonRoyal hover:text-goldMuted transition-colors animate-float-gentle">
+            <span data-i18n="scrollCue" class="lang-badge text-[10px] uppercase tracking-[0.28em] font-semibold">Ceremony Details</span>
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 2. QURANIC VERSE / BLESSING BANNER                        -->
+    <!-- ========================================================= -->
+    <section class="py-4 sm:py-6 reveal">
+      <div class="cream-cotton-card rounded-3xl p-6 sm:p-9 text-center max-w-2xl mx-auto">
+        <p class="font-arabic text-2xl sm:text-3xl text-crimsonRoyal mb-2.5" dir="rtl" lang="ar">
+          وَخَلَقْنَاكُمْ أَزْوَاجًا
+        </p>
+        <blockquote data-i18n="quranVerse" class="lang-serif font-serif italic text-xl sm:text-2xl text-crimsonDark font-semibold leading-relaxed">
+          “And We created you in pairs.”
+        </blockquote>
+        <p data-i18n="quranRef" class="lang-badge text-xs uppercase tracking-[0.25em] text-goldMuted font-semibold mt-2.5">
+          Surah An-Naba • 78:8
+        </p>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 3. WEDDING EVENTS & DUAL COUNTDOWN SECTION                -->
+    <!-- ========================================================= -->
+    <section id="events" class="py-10 sm:py-14">
+      <div class="text-center mb-9 sm:mb-12 reveal">
+        <span data-i18n="inshaAllahBadge" class="lang-badge inline-block px-3.5 py-1 rounded-full bg-goldBright/15 border border-goldBright/40 text-xs uppercase tracking-[0.3em] text-goldBright font-medium">
+          Insha'Allah
+        </span>
+        <h2 data-i18n="celebrationsTitle" class="lang-display font-display text-2xl sm:text-4xl font-bold text-creamPaper mt-3 drop-shadow">
+          Wedding Celebrations
+        </h2>
+        <p data-i18n="celebrationsSub" class="lang-serif font-serif text-base sm:text-lg text-creamWarm/85 mt-2 max-w-md mx-auto">
+          Join us as we celebrate love, tradition, and the sacred union of two families in Kanpur.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+
+        <!-- EVENT 1: HALDI & MANJHA CEREMONY (WITH LIVE COUNTDOWN) -->
+        <article class="reveal cream-cotton-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between group hover:border-crimsonRoyal transition-all duration-500">
+          <div>
+            <!-- Top Emblem Icon (Clean, without Ceremony I label) -->
+            <div class="flex items-center justify-between mb-5">
+              <span data-i18n="haldiDateShort" class="lang-badge px-3.5 py-1 rounded-full bg-amber-600/15 border border-amber-700/35 text-amber-900 text-[11px] font-bold uppercase tracking-[0.18em]">
+                8 January 2027
+              </span>
+              <div class="w-11 h-11 rounded-full bg-crimsonRoyal border border-goldBright flex items-center justify-center text-goldBright shadow-sm">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+                </svg>
+              </div>
+            </div>
+
+            <h3 data-i18n="haldiTitle" class="lang-display font-display text-2xl sm:text-3xl font-bold text-crimsonDark mb-2">
+              Haldi &amp; Manjha Ceremony
+            </h3>
+            <h3 data-i18n="haldiTitle" class="lang-display font-display text-2xl sm:text-3xl font-bold text-crimsonDark mb-5">
+              Manjha Ceremony
+            </h3>
+
+            <!-- Dedicated Live Countdown for Manjha (8 Jan 2027, 12:00 IST) -->
+            <div class="mb-5 p-3.5 rounded-2xl bg-crimsonDark/95 border border-goldAntique/70 shadow-inner">
+              <p data-i18n="haldiCountdownLabel" class="lang-badge text-[10px] uppercase tracking-[0.22em] text-goldBright/90 text-center font-semibold mb-2.5">
+                Countdown to Manjha
+              </p>
+              <div class="grid grid-cols-4 gap-2 text-center" dir="ltr">
+                <div class="rounded-xl py-2 px-1 bg-burgundyDeep/80 border border-goldAntique/40">
+                  <span id="haldi-days" class="block font-display text-lg sm:text-xl font-bold text-goldBright">37</span>
+                  <span data-i18n="unitDays" class="lang-badge block text-[9px] uppercase tracking-wider text-creamWarm/80 mt-0.5">Days</span>
+                </div>
+                <div class="rounded-xl py-2 px-1 bg-burgundyDeep/80 border border-goldAntique/40">
+                  <span id="haldi-hours" class="block font-display text-lg sm:text-xl font-bold text-goldBright">00</span>
+                  <span data-i18n="unitHours" class="lang-badge block text-[9px] uppercase tracking-wider text-creamWarm/80 mt-0.5">Hours</span>
+                </div>
+                <div class="rounded-xl py-2 px-1 bg-burgundyDeep/80 border border-goldAntique/40">
+                  <span id="haldi-minutes" class="block font-display text-lg sm:text-xl font-bold text-goldBright">00</span>
+                  <span data-i18n="unitMins" class="lang-badge block text-[9px] uppercase tracking-wider text-creamWarm/80 mt-0.5">Mins</span>
+                </div>
+                <div class="rounded-xl py-2 px-1 bg-burgundyDeep/80 border border-goldAntique/40">
+                  <span id="haldi-seconds" class="block font-display text-lg sm:text-xl font-bold text-goldBright">00</span>
+                  <span data-i18n="unitSecs" class="lang-badge block text-[9px] uppercase tracking-wider text-creamWarm/80 mt-0.5">Secs</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Event Details List -->
+            <div class="space-y-3.5 border-t border-goldAntique/35 pt-4 text-sm sm:text-base">
+              <div class="flex items-start gap-3.5">
+                <svg class="w-5 h-5 text-crimsonRoyal shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
+                </svg>
+                <div>
+                  <p data-i18n="haldiDateFull" class="lang-serif font-bold text-crimsonDark">Friday, 8 January 2027</p>
+                  <p data-i18n="haldiTimeSub" class="lang-serif text-xs text-bronzeText mt-0.5">Traditional Daytime Festivities</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <svg class="w-5 h-5 text-crimsonRoyal shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                </svg>
+                <div>
+                  <p data-i18n="haldiVenue" class="lang-serif font-bold text-crimsonDark">Hassan House</p>
+                  <p data-i18n="kanpurUP" class="lang-serif text-xs text-bronzeText mt-0.5">Kanpur, Uttar Pradesh</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Action Buttons (Google Maps + Google Calendar ONLY — .ICS removed) -->
+          <div class="mt-6 pt-5 border-t border-goldAntique/35 flex flex-col gap-2.5">
+            <a
+              href="https://maps.app.goo.gl/naA8XKrD3LH6zzoo8"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full py-3.5 px-5 rounded-xl bg-crimson-gradient text-goldBright border border-goldAntique font-semibold text-xs sm:text-sm uppercase tracking-wider flex items-center justify-center gap-2 shadow-md hover:brightness-110 transition-all active:scale-[0.98]"
+            >
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+              </svg>
+              <span data-i18n="btnGoogleMaps" class="lang-badge">Open in Google Maps</span>
+            </a>
+
+            <a
+              href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Manjha+Ceremony+-+Laiba+%26+Faizan&dates=20270108T063000Z/20270108T123000Z&details=Manjha+Ceremony+of+Laiba+Irfan+%26+Mohammad+Faizan+Khan+at+Hassan+House,+Kanpur.+Map:+https://maps.app.goo.gl/naA8XKrD3LH6zzoo8&location=Hassan+House,+Kanpur"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full py-3 px-4 rounded-xl border border-goldAntique/65 bg-creamWarm/85 hover:bg-creamWarm text-crimsonDark text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors"
+            >
+              <svg class="w-4 h-4 text-crimsonRoyal shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
+              </svg>
+              <span data-i18n="btnGoogleCal" class="lang-badge">Add to Google Calendar</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- EVENT 2: NIKAH CEREMONY (WITH LIVE COUNTDOWN) -->
+        <article class="reveal cream-cotton-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between group hover:border-crimsonRoyal transition-all duration-500">
+          <div>
+            <!-- Top Emblem Icon (Clean, without Ceremony II • Main Event label) -->
+            <div class="flex items-center justify-between mb-5">
+              <span data-i18n="nikahDateShort" class="lang-badge px-3.5 py-1 rounded-full bg-crimsonRoyal/12 border border-crimsonRoyal/35 text-crimsonRoyal text-[11px] font-bold uppercase tracking-[0.18em]">
+                10 January 2027
+              </span>
+              <div class="w-11 h-11 rounded-full bg-crimsonRoyal border border-goldBright flex items-center justify-center text-goldBright shadow-sm">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                </svg>
+              </div>
+            </div>
+
+            <h3 data-i18n="nikahTitle" class="lang-display font-display text-2xl sm:text-3xl font-bold text-crimsonDark mb-2">
+              Nikah Ceremony
+            </h3>
+            <h3 data-i18n="nikahTitle" class="lang-display font-display text-2xl sm:text-3xl font-bold text-crimsonDark mb-5">
+              Nikah Ceremony
+            </h3>
+
+            <!-- Dedicated Live Countdown for Nikah Ceremony (10 Jan 2027, 19:00 IST) -->
+            <div class="mb-5 p-3.5 rounded-2xl bg-crimsonDark/95 border border-goldAntique/70 shadow-inner">
+              <p data-i18n="nikahCountdownLabel" class="lang-badge text-[10px] uppercase tracking-[0.22em] text-goldBright/90 text-center font-semibold mb-2.5">
+                Countdown to Sacred Nikah
+              </p>
+              <div class="grid grid-cols-4 gap-2 text-center" dir="ltr">
+                <div class="rounded-xl py-2 px-1 bg-burgundyDeep/80 border border-goldAntique/40">
+                  <span id="nikah-days" class="block font-display text-lg sm:text-xl font-bold text-goldBright">39</span>
+                  <span data-i18n="unitDays" class="lang-badge block text-[9px] uppercase tracking-wider text-creamWarm/80 mt-0.5">Days</span>
+                </div>
+                <div class="rounded-xl py-2 px-1 bg-burgundyDeep/80 border border-goldAntique/40">
+                  <span id="nikah-hours" class="block font-display text-lg sm:text-xl font-bold text-goldBright">00</span>
+                  <span data-i18n="unitHours" class="lang-badge block text-[9px] uppercase tracking-wider text-creamWarm/80 mt-0.5">Hours</span>
+                </div>
+                <div class="rounded-xl py-2 px-1 bg-burgundyDeep/80 border border-goldAntique/40">
+                  <span id="nikah-minutes" class="block font-display text-lg sm:text-xl font-bold text-goldBright">00</span>
+                  <span data-i18n="unitMins" class="lang-badge block text-[9px] uppercase tracking-wider text-creamWarm/80 mt-0.5">Mins</span>
+                </div>
+                <div class="rounded-xl py-2 px-1 bg-burgundyDeep/80 border border-goldAntique/40">
+                  <span id="nikah-seconds" class="block font-display text-lg sm:text-xl font-bold text-goldBright">00</span>
+                  <span data-i18n="unitSecs" class="lang-badge block text-[9px] uppercase tracking-wider text-creamWarm/80 mt-0.5">Secs</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Event Details List -->
+            <div class="space-y-3.5 border-t border-goldAntique/35 pt-4 text-sm sm:text-base">
+              <div class="flex items-start gap-3.5">
+                <svg class="w-5 h-5 text-crimsonRoyal shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
+                </svg>
+                <div>
+                  <p data-i18n="nikahDateFull" class="lang-serif font-bold text-crimsonDark">Sunday, 10 January 2027</p>
+                  <p data-i18n="nikahTimeSub" class="lang-serif text-xs text-bronzeText mt-0.5">Evening Nikah &amp; Dinner Reception</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <svg class="w-5 h-5 text-crimsonRoyal shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                </svg>
+                <div>
+                  <p data-i18n="nikahVenue" class="lang-serif font-bold text-crimsonDark">Raja Galaxy</p>
+                  <p data-i18n="kanpurUP" class="lang-serif text-xs text-bronzeText mt-0.5">Kanpur, Uttar Pradesh</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Action Buttons (Google Maps + Google Calendar ONLY — .ICS removed) -->
+          <div class="mt-6 pt-5 border-t border-goldAntique/35 flex flex-col gap-2.5">
+            <a
+              href="https://share.google/vRQvoskg072pj5Ah1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full py-3.5 px-5 rounded-xl bg-crimson-gradient text-goldBright border border-goldAntique font-semibold text-xs sm:text-sm uppercase tracking-wider flex items-center justify-center gap-2 shadow-md hover:brightness-110 transition-all active:scale-[0.98]"
+            >
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+              </svg>
+              <span data-i18n="btnGoogleMaps" class="lang-badge">Open in Google Maps</span>
+            </a>
+
+            <a
+              href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Nikah+Ceremony+-+Laiba+Irfan+%26+Mohammad+Faizan+Khan&dates=20270110T133000Z/20270110T180000Z&details=Sacred+Nikah+Ceremony+of+Laiba+Irfan+%26+Mohammad+Faizan+Khan+at+Raja+Galaxy,+Kanpur.+Map:+https://share.google/vRQvoskg072pj5Ah1&location=Raja+Galaxy,+Kanpur"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full py-3 px-4 rounded-xl border border-goldAntique/65 bg-creamWarm/85 hover:bg-creamWarm text-crimsonDark text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors"
+            >
+              <svg class="w-4 h-4 text-crimsonRoyal shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
+              </svg>
+              <span data-i18n="btnGoogleCal" class="lang-badge">Add to Google Calendar</span>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 4. INTERACTIVE 3D CARD-FLIP DU'A SECTION (NO EMOJIS)      -->
+    <!-- ========================================================= -->
+    <section id="dua-section" class="py-10 sm:py-14">
+      <div class="text-center mb-8 sm:mb-10 reveal">
+        <span data-i18n="duaEyebrow" class="lang-badge inline-block px-3.5 py-1 rounded-full bg-goldBright/15 border border-goldBright/40 text-xs uppercase tracking-[0.3em] text-goldBright font-medium">
+          Heartfelt Prayers
+        </span>
+        <h2 data-i18n="duaSectionTitle" class="lang-display font-display text-2xl sm:text-4xl font-bold text-creamPaper mt-3 drop-shadow">
+          Send a Du'a for Laiba &amp; Faizan
+        </h2>
+        <p data-i18n="duaSectionSub" class="lang-serif font-serif text-base sm:text-lg text-creamWarm/85 mt-2 max-w-lg mx-auto">
+          Tap the royal crimson &amp; gold button below to recite a sacred Islamic marriage blessing for the couple.
+        </p>
+      </div>
+
+      <div class="max-w-2xl mx-auto reveal dua-3d-perspective">
+        <div
+          id="duaDisplayCard"
+          class="cream-cotton-card dua-3d-card rounded-3xl p-7 sm:p-11 text-center relative overflow-hidden"
+        >
+          <!-- Specular Gold Light Sheen Overlay -->
+          <div id="duaGoldSheen" class="dua-gold-sheen"></div>
+
+          <!-- Corner Embossed Gold Flourishes -->
+          <svg class="w-8 h-8 text-goldAntique/65 absolute top-3.5 left-3.5 pointer-events-none" viewBox="0 0 32 32" fill="none">
+            <path d="M2 18V4C2 2.89543 2.89543 2 4 2H18M2 10H10V2" stroke="currentColor" stroke-width="1.2"/>
+          </svg>
+          <svg class="w-8 h-8 text-goldAntique/65 absolute top-3.5 right-3.5 rotate-90 pointer-events-none" viewBox="0 0 32 32" fill="none">
+            <path d="M2 18V4C2 2.89543 2.89543 2 4 2H18M2 10H10V2" stroke="currentColor" stroke-width="1.2"/>
+          </svg>
+          <svg class="w-8 h-8 text-goldAntique/65 absolute bottom-3.5 left-3.5 -rotate-90 pointer-events-none" viewBox="0 0 32 32" fill="none">
+            <path d="M2 18V4C2 2.89543 2.89543 2 4 2H18M2 10H10V2" stroke="currentColor" stroke-width="1.2"/>
+          </svg>
+          <svg class="w-8 h-8 text-goldAntique/65 absolute bottom-3.5 right-3.5 rotate-180 pointer-events-none" viewBox="0 0 32 32" fill="none">
+            <path d="M2 18V4C2 2.89543 2.89543 2 4 2H18M2 10H10V2" stroke="currentColor" stroke-width="1.2"/>
+          </svg>
+
+          <!-- Du'a Category Pill -->
+          <div class="mb-5">
+            <span
+              id="duaCategoryBadge"
+              class="lang-badge inline-block px-4 py-1 rounded-full bg-crimsonRoyal/10 border border-crimsonRoyal/30 text-[11px] uppercase tracking-[0.22em] text-crimsonRoyal font-bold"
+            >
+              Prophetic Sunnah Nikah Du'a
+            </span>
+          </div>
+
+          <!-- Du'a Content Wrapper -->
+          <div id="duaContentBox" class="space-y-4 min-h-[175px] sm:min-h-[165px] flex flex-col items-center justify-center">
+            <p
+              id="duaArabicText"
+              class="font-arabic text-2xl sm:text-3xl md:text-4xl text-crimsonRoyal leading-relaxed"
+              dir="rtl"
+              lang="ar"
+            >
+              بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
+            </p>
+
+            <p
+              id="duaTransliterationText"
+              class="font-serif italic text-base sm:text-lg text-goldMuted font-semibold tracking-wide"
+              dir="ltr"
+            >
+              “BarakAllahu laka wa baraka ‘alayka wa jama’a baynakuma fi khayr.”
+            </p>
+
+            <p
+              id="duaMeaningText"
+              class="lang-serif font-serif text-lg sm:text-xl text-crimsonDark font-medium leading-relaxed max-w-xl mx-auto"
+            >
+              May Allah bless you, shower His blessings upon you both, and unite you together in all that is good.
+            </p>
+          </div>
+
+          <!-- Ornamental Geometric Star Divider (Zero Emojis) -->
+          <div class="flex items-center justify-center gap-3 my-6 w-44 mx-auto">
+            <span class="h-[1px] flex-1 bg-gradient-to-r from-transparent to-goldAntique"></span>
+            <svg class="w-3.5 h-3.5 text-crimsonRoyal" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z" />
+            </svg>
+            <span class="h-[1px] flex-1 bg-gradient-to-l from-transparent to-goldAntique"></span>
+          </div>
+
+          <!-- Tactile Crimson & Gold Random Du'a Button -->
+          <div class="flex flex-col items-center gap-3">
+            <button
+              id="reciteDuaBtn"
+              type="button"
+              class="group relative inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-crimson-gradient text-goldBright border-2 border-goldAntique font-semibold text-xs sm:text-sm uppercase tracking-[0.2em] shadow-[0_10px_28px_rgba(74,7,16,0.38)] hover:brightness-110 transition-all duration-300 active:scale-95 cursor-pointer"
+            >
+              <svg class="w-4 h-4 transition-transform duration-500 group-hover:rotate-180" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
+              </svg>
+              <span data-i18n="btnReciteDua" class="lang-badge">Recite Another Du'a</span>
+              <svg class="w-4 h-4 transition-transform duration-500 group-hover:-rotate-180" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
+              </svg>
+            </button>
+
+            <p id="duaRecitedCounter" class="lang-badge text-[11px] uppercase tracking-[0.22em] text-bronzeText font-semibold mt-1">
+              Ameen • Tap to send a new blessing
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 5. FOOTER WITH RSVP (MOHAMMAD IRFAN & MOHAMMAD ANAS)      -->
+    <!-- ========================================================= -->
+    <footer class="pt-10 pb-14 text-center reveal border-t border-goldBright/25 mt-6">
+      <!-- Dignified RSVP Card -->
+      <div class="cream-cotton-card rounded-3xl p-6 sm:p-8 max-w-xl mx-auto mb-10">
+        <span data-i18n="rsvpLabel" class="lang-badge inline-block px-4 py-1 rounded-full bg-crimsonRoyal text-creamPaper text-xs uppercase tracking-[0.3em] font-semibold mb-3">
+          R.S.V.P
+        </span>
+        <div class="flex items-center justify-center gap-3 my-2 w-40 mx-auto">
+          <span class="h-[1px] flex-1 bg-gradient-to-r from-transparent to-goldAntique"></span>
+          <svg class="w-3.5 h-3.5 text-crimsonRoyal" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z" />
+          </svg>
+          <span class="h-[1px] flex-1 bg-gradient-to-l from-transparent to-goldAntique"></span>
+        </div>
+        <div class="mt-3 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-5">
+          <p data-i18n="rsvpName1" class="lang-display font-display text-xl sm:text-2xl font-bold text-crimsonDark">
+            Mohammad Irfan
+          </p>
+          <span class="hidden sm:inline text-goldAntique text-lg">&bull;</span>
+          <p data-i18n="rsvpName2" class="lang-display font-display text-xl sm:text-2xl font-bold text-crimsonDark">
+            Mohammad Anas
+          </p>
+        </div>
+      </div>
+
+      <!-- Interlocking L & F Crimson & Gold Monogram Crest -->
+      <div class="w-24 h-24 sm:w-28 sm:h-28 mx-auto relative flex items-center justify-center rounded-full bg-creamPaper border-2 border-goldAntique shadow-xl" dir="ltr">
+        <svg class="w-full h-full text-crimsonRoyal" viewBox="0 0 120 120" fill="none">
+          <circle cx="60" cy="60" r="52" stroke="#C59B27" stroke-width="1.2"/>
+          <circle cx="60" cy="60" r="46" stroke="#C59B27" stroke-width="0.6" stroke-dasharray="3 3"/>
+          <polygon points="60,10 73,47 110,60 73,73 60,110 47,73 10,60 47,47" stroke="#C59B27" stroke-width="0.6" stroke-opacity="0.45"/>
+          <text x="45" y="68" text-anchor="middle" fill="#4A0710" font-family="'Cinzel Decorative', serif" font-size="30" font-weight="700">L</text>
+          <text x="60" y="64" text-anchor="middle" fill="#9E7816" font-family="'Cormorant Garamond', serif" font-style="italic" font-size="16">&amp;</text>
+          <text x="76" y="72" text-anchor="middle" fill="#4A0710" font-family="'Cinzel Decorative', serif" font-size="30" font-weight="700">F</text>
+        </svg>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- ========================================================= -->
+  <!-- JAVASCRIPT: TRILINGUAL I18N, DUAL COUNTDOWNS, 3D DU'A     -->
+  <!-- ========================================================= -->
+  <script>
+    // ---------------------------------------------------------
+    // 1. TRILINGUAL LOCALIZATION DICTIONARY (EN / HI / UR)
+    // ---------------------------------------------------------
+    let currentLang = 'en';
+
+    const i18nStrings = {
+      en: {
+        envHeader: "Royal Nikah Invitation",
+        envSaveDate: "Save The Date • 10 Jan 2027",
+        envCoupleShort: "Laiba & Faizan",
+        envHonour: "Request the honour of your presence",
+        envTapPrompt: "Tap Seal to Open Invitation",
+        btnEnvelope: "Envelope",
+        btnMelody: "Melody",
+        btnPlaying: "Playing",
+        bismillahSub: "In the name of Allah, the Most Gracious, the Most Merciful",
+        togetherBadge: "Together With Their Families",
+        hostPleasure: "Request the pleasure of your company at the wedding celebrations of",
+        brideName: "Laiba Irfan",
+        daughterOf: "Daughter of ",
+        brideFather: "Mr. Mohammad Irfan",
+        wedsWord: "weds",
+        groomName: "Mohammad Faizan Khan",
+        sonOf: "Son of ",
+        groomFather: "Mr. Mohammad Aslam Khan",
+        weddingDatesBanner: "8 & 10 January 2027",
+        weddingCityBanner: "Kanpur, Uttar Pradesh, India",
+        scrollCue: "Ceremony Details",
+        quranVerse: "“And We created you in pairs.”",
+        quranRef: "Surah An-Naba • 78:8",
+        inshaAllahBadge: "Insha'Allah",
+        celebrationsTitle: "Wedding Celebrations",
+        celebrationsSub: "Join us as we celebrate love, tradition, and the sacred union of two families in Kanpur.",
+        haldiDateShort: "8 January 2027",
+        haldiTitle: "Manjha Ceremony",
+        haldiCountdownLabel: "Countdown to Manjha",
+        haldiDateFull: "Friday, 8 January 2027",
+        haldiTimeSub: "Traditional Daytime Festivities",
+        haldiVenue: "Hassan House",
+        nikahDateShort: "10 January 2027",
+        nikahTitle: "Nikah Ceremony",
+        nikahCountdownLabel: "Countdown to Sacred Nikah",
+        nikahDateFull: "Sunday, 10 January 2027",
+        nikahTimeSub: "Evening Nikah & Dinner Reception",
+        nikahVenue: "Raja Galaxy",
+        kanpurUP: "Kanpur, Uttar Pradesh",
+        unitDays: "Days",
+        unitHours: "Hours",
+        unitMins: "Mins",
+        unitSecs: "Secs",
+        btnGoogleMaps: "Open in Google Maps",
+        btnGoogleCal: "Add to Google Calendar",
+        duaEyebrow: "Heartfelt Prayers",
+        duaSectionTitle: "Send a Du'a for Laiba & Faizan",
+        duaSectionSub: "Tap the royal crimson & gold button below to recite a sacred Islamic marriage blessing for the couple.",
+        btnReciteDua: "Recite Another Du'a",
+        duaCounterInitial: "Ameen • Tap to send a new blessing",
+        duaCounterFormat: (count) => `Ameen • ${count} Blessings Recited for Laiba & Faizan`,
+        rsvpLabel: "R.S.V.P",
+        rsvpName1: "Mohammad Irfan",
+        rsvpName2: "Mohammad Anas",
+        toastMelodyOn: "Ambient wedding harp melody enabled",
+        toastMelodyOff: "Ambient melody paused",
+        toastLangChanged: "Language switched to English"
+      },
+      hi: {
+        envHeader: "शाही निकाह निमंत्रण",
+        envSaveDate: "तारीख़ याद रखें • 10 जनवरी 2027",
+        envCoupleShort: "लाइबा और फ़ैज़ान",
+        envHonour: "आपकी गरिमामयी उपस्थिति की कामना करते हैं",
+        envTapPrompt: "निमंत्रण खोलने के लिए मुहर पर स्पर्श करें",
+        btnEnvelope: "लिफ़ाफ़ा",
+        btnMelody: "संगीत",
+        btnPlaying: "बज रहा है",
+        bismillahSub: "अल्लाह के नाम से जो बड़ा मेहरबान और निहायत रहम वाला है",
+        togetherBadge: "अपने परिवारों के साथ",
+        hostPleasure: "आप से इस मुबारक विवाह समारोह में तशरीफ़ लाने की गुज़ारिश करते हैं",
+        brideName: "लाइबा इरफ़ान",
+        daughterOf: "सुपुत्री ",
+        brideFather: "जनाब मोहम्मद इरफ़ान",
+        wedsWord: "संग",
+        groomName: "मोहम्मद फ़ैज़ान ख़ान",
+        sonOf: "सुपुत्र ",
+        groomFather: "जनाब मोहम्मद असलम ख़ान",
+        weddingDatesBanner: "8 और 10 जनवरी 2027",
+        weddingCityBanner: "कानपुर, उत्तर प्रदेश, भारत",
+        scrollCue: "समारोह विवरण",
+        quranVerse: "“और हमने तुम्हें जोड़ों में पैदा किया।”",
+        quranRef: "सूरह अन-नबा • 78:8",
+        inshaAllahBadge: "इंशा'अल्लाह",
+        celebrationsTitle: "विवाह समारोह",
+        celebrationsSub: "कानपुर में दो परिवारों के इस पाक मिलन और खुशियों के जश्न में हमारे साथ शामिल हों।",
+        haldiDateShort: "8 जनवरी 2027",
+        haldiTitle: "मांझा समारोह",
+        haldiCountdownLabel: "मांझा समारोह का काउंटडाउन",
+        haldiDateFull: "शुक्रवार, 8 जनवरी 2027",
+        haldiTimeSub: "पारंपरिक दिन का समारोह",
+        haldiVenue: "हसन हाउस",
+        nikahDateShort: "10 जनवरी 2027",
+        nikahTitle: "निकाह समारोह",
+        nikahCountdownLabel: "पाक निकाह का काउंटडाउन",
+        nikahDateFull: "रविवार, 10 जनवरी 2027",
+        nikahTimeSub: "शाम का निकाह और दावत-ए-वलीमा",
+        nikahVenue: "राजा गैलेक्सी",
+        kanpurUP: "कानपुर, उत्तर प्रदेश",
+        unitDays: "दिन",
+        unitHours: "घंटे",
+        unitMins: "मिनट",
+        unitSecs: "सेकंड",
+        btnGoogleMaps: "गूगल मैप्स में देखें",
+        btnGoogleCal: "गूगल कैलेंडर में जोड़ें",
+        duaEyebrow: "दिली दुआएं",
+        duaSectionTitle: "लाइबा और फ़ैज़ान के लिए दुआ भेजें",
+        duaSectionSub: "जोड़े के लिए एक मुबारक इस्लामी दुआ पढ़ने के लिए नीचे दिए गए शाही बटन पर क्लिक करें।",
+        btnReciteDua: "एक और दुआ पढ़ें",
+        duaCounterInitial: "आमीन • नई दुआ भेजने के लिए स्पर्श करें",
+        duaCounterFormat: (count) => `आमीन • लाइबा और फ़ैज़ान के लिए ${count} दुआएं पढ़ी गईं`,
+        rsvpLabel: "दर्शनाभिलाषी (R.S.V.P)",
+        rsvpName1: "मोहम्मद इरफ़ान",
+        rsvpName2: "मोहम्मद अनस",
+        toastMelodyOn: "शाही संगीत शुरू हो गया है",
+        toastMelodyOff: "संगीत बंद कर दिया गया है",
+        toastLangChanged: "भाषा हिन्दी में बदल दी गई है"
+      },
+      ur: {
+        envHeader: "شاہی دعوت نامہ نکاح",
+        envSaveDate: "تاریخ محفوظ رکھیں • 10 جنوری 2027",
+        envCoupleShort: "لائبہ اور فیضان",
+        envHonour: "آپ کی پُر وقار شرکت کے متمنی ہیں",
+        envTapPrompt: "دعوت نامہ کھولنے کے لیے مہر پر کلک کریں",
+        btnEnvelope: "لفافہ",
+        btnMelody: "نغمہ",
+        btnPlaying: "جاری ہے",
+        bismillahSub: "اللہ کے نام سے شروع جو نہایت مہربان رحم والا ہے",
+        togetherBadge: "اہلِ خانہ کے ہمراہ",
+        hostPleasure: "آپ کو اس پُر مسرت تقریبِ نکاح میں شرکت کی پُر خلوص دعوت دیتے ہیں",
+        brideName: "لائبہ عرفان",
+        daughterOf: "بنتِ ",
+        brideFather: "جناب محمد عرفان",
+        wedsWord: "ہمراہ",
+        groomName: "محمد فیضان خان",
+        sonOf: "ابنِ ",
+        groomFather: "جناب محمد اسلم خان",
+        weddingDatesBanner: "8 اور 10 جنوری 2027",
+        weddingCityBanner: "کانپور، اتر پردیش، بھارت",
+        scrollCue: "تفصیلاتِ تقریب",
+        quranVerse: "”اور ہم نے تمہیں جوڑوں کی صورت میں پیدا کیا۔“",
+        quranRef: "سورۃ النباء • 78:8",
+        inshaAllahBadge: "ان شاء اللہ",
+        celebrationsTitle: "تقریباتِ شادی",
+        celebrationsSub: "کانپور میں دو خاندانوں کے اس بابرکت ملاپ اور خوشیوں میں ہمارے شریک ہوں۔",
+        haldiDateShort: "8 جنوری 2027",
+        haldiTitle: "تقریبِ مانجھا",
+        haldiCountdownLabel: "مانجھا تقریب کا الٹا شمار",
+        haldiDateFull: "جمعہ، 8 جنوری 2027",
+        haldiTimeSub: "روایتی دن کی تقریب",
+        haldiVenue: "حسن ہاؤس",
+        nikahDateShort: "10 جنوری 2027",
+        nikahTitle: "تقریبِ نکاح",
+        nikahCountdownLabel: "بابرکت نکاح کا الٹا شمار",
+        nikahDateFull: "اتوار، 10 جنوری 2027",
+        nikahTimeSub: "شام کا نکاح اور عشائیہ",
+        nikahVenue: "راجا گیلکسی",
+        kanpurUP: "کانپور، اتر پردیش",
+        unitDays: "دن",
+        unitHours: "گھنٹے",
+        unitMins: "منٹ",
+        unitSecs: "سیکنڈ",
+        btnGoogleMaps: "گوگل میپس پر دیکھیں",
+        btnGoogleCal: "گوگل کیلنڈر میں شامل کریں",
+        duaEyebrow: "پُر خلوص دعائیں",
+        duaSectionTitle: "لائبہ اور فیضان کے لیے دعا بھیجیں",
+        duaSectionSub: "نئے جوڑے کے لیے مسنون دعائے خیر پڑھنے کے لیے نیچے دیے گئے بٹن کو دبائیں۔",
+        btnReciteDua: "ایک اور دعا پڑھیں",
+        duaCounterInitial: "آمین • نئی دعا بھیجنے کے لیے کلک کریں",
+        duaCounterFormat: (count) => `آمین • لائبہ اور فیضان کے لیے ${count} دعائیں پڑھی گئیں`,
+        rsvpLabel: "منتظرِ قدوم (R.S.V.P)",
+        rsvpName1: "محمد عرفان",
+        rsvpName2: "محمد انس",
+        toastMelodyOn: "شاہی ساز و نغمہ شروع ہو گیا ہے",
+        toastMelodyOff: "نغمہ روک دیا گیا ہے",
+        toastLangChanged: "زبان اردو میں تبدیل کر دی گئی ہے"
+      }
+    };
+
+    // ---------------------------------------------------------
+    // 2. SYNTHESIZED AMBIENT WEDDING HARP & ROYAL CHIMES
+    // ---------------------------------------------------------
+    let audioCtx = null;
+    let isMusicPlaying = false;
+    let melodyInterval = null;
+    let melodyStep = 0;
+
+    // Gentle D-Major / Hijaz-inspired royal harp progression
+    const harpNotes = [
+      293.66, 369.99, 440.00, 587.33, 659.25, 587.33, 440.00, 369.99,
+      329.63, 440.00, 493.88, 659.25, 739.99, 659.25, 493.88, 440.00
+    ];
+
+    function ensureAudioContext() {
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (AudioContextClass) {
+          audioCtx = new AudioContextClass();
+        }
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume().catch(() => {});
+      }
+      return audioCtx;
+    }
+
+    function playHarpPluck(freq, volume = 0.045, duration = 2.4) {
+      const ctx = ensureAudioContext();
+      if (!ctx || ctx.state !== 'running') return;
+
+      const now = ctx.currentTime;
+      const osc1 = ctx.createOscillator();
+      const osc2 = ctx.createOscillator();
+      const gain = ctx.createGain();
+
+      osc1.type = 'sine';
+      osc1.frequency.setValueAtTime(freq, now);
+
+      osc2.type = 'triangle';
+      osc2.frequency.setValueAtTime(freq * 2, now);
+
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.exponentialRampToValueAtTime(volume, now + 0.04);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+      const overtoneGain = ctx.createGain();
+      overtoneGain.gain.setValueAtTime(0.22, now);
+
+      osc1.connect(gain);
+      osc2.connect(overtoneGain);
+      overtoneGain.connect(gain);
+      gain.connect(ctx.destination);
+
+      osc1.start(now);
+      osc2.start(now);
+      osc1.stop(now + duration + 0.05);
+      osc2.stop(now + duration + 0.05);
+    }
+
+    function playChimeEffect(frequencies = [523.25, 659.25, 783.99, 1046.5]) {
+      const ctx = ensureAudioContext();
+      if (!ctx) return;
+      frequencies.forEach((freq, idx) => {
+        setTimeout(() => {
+          playHarpPluck(freq, 0.055, 1.8);
+        }, idx * 85);
+      });
+    }
+
+    function updateMusicUI(playing) {
+      const mutedIcon = document.getElementById('musicIconMuted');
+      const playingIcon = document.getElementById('musicIconPlaying');
+      if (!mutedIcon || !playingIcon) return;
+
+      if (playing) {
+        mutedIcon.classList.add('hidden');
+        playingIcon.classList.remove('hidden');
+        playingIcon.classList.add('flex');
+      } else {
+        playingIcon.classList.add('hidden');
+        playingIcon.classList.remove('flex');
+        mutedIcon.classList.remove('hidden');
+      }
+    }
+
+    function startAmbientMusic(silent = false) {
+      const ctx = ensureAudioContext();
+      if (!ctx) return;
+
+      if (ctx.state === 'suspended') {
+        ctx.resume().then(() => {
+          if (!isMusicPlaying) {
+            beginMelodyLoop(silent);
+          }
+        }).catch(() => {});
+        return;
+      }
+
+      if (!isMusicPlaying) {
+        beginMelodyLoop(silent);
+      }
+    }
+
+    function beginMelodyLoop(silent) {
+      isMusicPlaying = true;
+      updateMusicUI(true);
+
+      playHarpPluck(harpNotes[melodyStep % harpNotes.length]);
+      melodyStep++;
+
+      clearInterval(melodyInterval);
+      melodyInterval = setInterval(() => {
+        if (!isMusicPlaying) return;
+        playHarpPluck(harpNotes[melodyStep % harpNotes.length]);
+        melodyStep++;
+      }, 680);
+
+      if (!silent) {
+        showToast(i18nStrings[currentLang].toastMelodyOn);
+      }
+    }
+
+    function stopAmbientMusic(silent = false) {
+      isMusicPlaying = false;
+      clearInterval(melodyInterval);
+      updateMusicUI(false);
+      if (!silent) {
+        showToast(i18nStrings[currentLang].toastMelodyOff);
+      }
+    }
+
+    document.getElementById('musicToggleBtn').addEventListener('click', () => {
+      if (isMusicPlaying) {
+        stopAmbientMusic(false);
+      } else {
+        startAmbientMusic(false);
+      }
+    });
+
+    // ---------------------------------------------------------
+    // 3. DUAL LIVE COUNTDOWN TIMERS (MANJHA & NIKAH)
+    // ---------------------------------------------------------
+    const manjhaTargetDate = new Date('2027-01-08T12:00:00+05:30').getTime();
+    const nikahTargetDate = new Date('2027-01-10T19:00:00+05:30').getTime();
+
+    function updateSingleCountdown(targetTime, prefix) {
+      const now = Date.now();
+      const diff = Math.max(0, targetTime - now);
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((diff / (1000 * 60)) % 60);
+      const seconds = Math.floor((diff / 1000) % 60);
+
+      const daysEl = document.getElementById(`${prefix}-days`);
+      const hoursEl = document.getElementById(`${prefix}-hours`);
+      const minsEl = document.getElementById(`${prefix}-minutes`);
+      const secsEl = document.getElementById(`${prefix}-seconds`);
+
+      // Plain integer for days (no extra leading zero)
+      if (daysEl) daysEl.textContent = String(days);
+      if (hoursEl) hoursEl.textContent = String(hours).padStart(2, '0');
+      if (minsEl) minsEl.textContent = String(minutes).padStart(2, '0');
+      if (secsEl) secsEl.textContent = String(seconds).padStart(2, '0');
+    }
+
+    function updateAllCountdowns() {
+      updateSingleCountdown(manjhaTargetDate, 'haldi');
+      updateSingleCountdown(nikahTargetDate, 'nikah');
+    }
+
+    updateAllCountdowns();
+    setInterval(updateAllCountdowns, 1000);
+
+    // ---------------------------------------------------------
+    // 4. 3D CELESTIAL GOLD PARTICLES & SPARKLE BURST CANVAS
+    // ---------------------------------------------------------
+    const particleCanvas = document.getElementById('particleCanvas');
+    const pCtx = particleCanvas ? particleCanvas.getContext('2d') : null;
+    let ambientParticles = [];
+    let burstStars = [];
+
+    function resizeParticleCanvas() {
+      if (!particleCanvas) return;
+      particleCanvas.width = window.innerWidth;
+      particleCanvas.height = window.innerHeight;
+    }
+
+    function drawFourPointGoldStar(ctx, x, y, outerR, innerR, rotation, alpha) {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(rotation);
+      ctx.beginPath();
+      for (let i = 0; i < 8; i++) {
+        const r = i % 2 === 0 ? outerR : innerR;
+        const angle = (i * Math.PI) / 4;
+        const px = Math.cos(angle) * r;
+        const py = Math.sin(angle) * r;
+        if (i === 0) ctx.moveTo(px, py);
+        else ctx.lineTo(px, py);
+      }
+      ctx.closePath();
+      ctx.fillStyle = `rgba(229, 193, 88, ${alpha})`;
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function triggerGoldSparkleBurst(originX, originY, count = 28) {
+      for (let i = 0; i < count; i++) {
+        const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.4;
+        const speed = 1.8 + Math.random() * 4.8;
+        burstStars.push({
+          x: originX,
+          y: originY,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed - 0.8,
+          size: 3 + Math.random() * 4.5,
+          rotation: Math.random() * Math.PI,
+          vRot: (Math.random() - 0.5) * 0.14,
+          alpha: 1,
+          decay: 0.016 + Math.random() * 0.012
+        });
+      }
+    }
+
+    function initParticleCanvas() {
+      if (!particleCanvas || !pCtx) return;
+      resizeParticleCanvas();
+      window.addEventListener('resize', resizeParticleCanvas);
+
+      const count = Math.min(48, Math.floor(window.innerWidth / 22));
+      ambientParticles = Array.from({ length: count }, () => ({
+        x: Math.random() * particleCanvas.width,
+        y: Math.random() * particleCanvas.height,
+        r: 1.2 + Math.random() * 2.6,
+        vy: -0.18 - Math.random() * 0.35,
+        vx: (Math.random() - 0.5) * 0.25,
+        alpha: 0.25 + Math.random() * 0.55,
+        isStar: Math.random() > 0.65,
+        rot: Math.random() * Math.PI,
+        vRot: (Math.random() - 0.5) * 0.02
+      }));
+
+      function animateParticles() {
+        pCtx.clearRect(0, 0, particleCanvas.width, particleCanvas.height);
+
+        for (let p of ambientParticles) {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.rot += p.vRot;
+
+          if (p.y < -12) {
+            p.y = particleCanvas.height + 12;
+            p.x = Math.random() * particleCanvas.width;
+          }
+          if (p.x < -12) p.x = particleCanvas.width + 12;
+          if (p.x > particleCanvas.width + 12) p.x = -12;
+
+          if (p.isStar) {
+            drawFourPointGoldStar(pCtx, p.x, p.y, p.r * 2.2, p.r * 0.75, p.rot, p.alpha);
+          } else {
+            pCtx.beginPath();
+            pCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            pCtx.fillStyle = `rgba(229, 193, 88, ${p.alpha})`;
+            pCtx.fill();
+          }
+        }
+
+        for (let i = burstStars.length - 1; i >= 0; i--) {
+          const s = burstStars[i];
+          s.x += s.vx;
+          s.y += s.vy;
+          s.vy += 0.06;
+          s.vx *= 0.98;
+          s.rot += s.vRot;
+          s.alpha -= s.decay;
+
+          if (s.alpha <= 0) {
+            burstStars.splice(i, 1);
+          } else {
+            drawFourPointGoldStar(pCtx, s.x, s.y, s.size, s.size * 0.35, s.rot, s.alpha);
+          }
+        }
+
+        requestAnimationFrame(animateParticles);
+      }
+
+      animateParticles();
+    }
+
+    initParticleCanvas();
+
+    // ---------------------------------------------------------
+    // 5. 3D ISLAMIC GEOMETRIC PARALLAX & SCROLL REVEAL
+    // ---------------------------------------------------------
+    (function init3DParallaxAndReveal() {
+      const parallaxPlane = document.getElementById('bg3dParallaxPlane');
+      if (parallaxPlane) {
+        window.addEventListener('mousemove', (e) => {
+          const nx = (e.clientX / window.innerWidth - 0.5) * 2;
+          const ny = (e.clientY / window.innerHeight - 0.5) * 2;
+          parallaxPlane.style.transform = `translate3d(${-nx * 14}px, ${-ny * 14}px, 0) rotateX(${ny * 3}deg) rotateY(${-nx * 3}deg)`;
+        }, { passive: true });
+      }
+
+      const revealElements = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        revealElements.forEach((el) => observer.observe(el));
+      } else {
+        revealElements.forEach((el) => el.classList.add('visible'));
+      }
+    })();
+
+    // ---------------------------------------------------------
+    // 6. REALISTIC 3D ENVELOPE TO CARD ANIMATION & AUTO-MELODY
+    // ---------------------------------------------------------
+    (function initEnvelopeSystem() {
+      const overlay = document.getElementById('envelopeOverlay');
+      const stageWrapper = document.getElementById('envelopeStageWrapper');
+      const topFlap = document.getElementById('envelopeTopFlap');
+      const slidingCard = document.getElementById('envelopeSlidingCard');
+      const sealBtn = document.getElementById('waxSealBtn');
+      const textBtn = document.getElementById('openEnvelopeTextBtn');
+      const headerPrompt = document.getElementById('envelopeHeaderPrompt');
+      const footerPrompt = document.getElementById('envelopeFooterPrompt');
+      const mainWrapper = document.getElementById('mainInvitationWrapper');
+      const replayBtn = document.getElementById('replayEnvelopeBtn');
+
+      let isAnimating = false;
+      let activeAnimations = [];
+
+      function trackAnim(anim) {
+        if (anim) activeAnimations.push(anim);
+        return anim;
+      }
+
+      function cancelAllAnimations() {
+        activeAnimations.forEach((anim) => {
+          try { anim.cancel(); } catch (e) {}
+        });
+        activeAnimations = [];
+      }
+
+      // Attempt gentle autoplay on load and unlock on first touch/click anywhere
+      window.addEventListener('load', () => {
+        startAmbientMusic(true);
+      });
+
+      function unlockAudioOnce() {
+        if (!isMusicPlaying) {
+          startAmbientMusic(true);
+        }
+        window.removeEventListener('pointerdown', unlockAudioOnce);
+        window.removeEventListener('keydown', unlockAudioOnce);
+      }
+      window.addEventListener('pointerdown', unlockAudioOnce, { passive: true });
+      window.addEventListener('keydown', unlockAudioOnce, { passive: true });
+
+      function openWeddingEnvelope(e) {
+        if (e) e.stopPropagation();
+        if (isAnimating || overlay.classList.contains('hidden-overlay')) return;
+        isAnimating = true;
+
+        // Guarantee ambient harp melody plays & trigger royal chime + gold star burst
+        startAmbientMusic(true);
+        playChimeEffect([587.33, 739.99, 880.0, 1174.66]);
+
+        const sealRect = sealBtn.getBoundingClientRect();
+        triggerGoldSparkleBurst(
+          sealRect.left + sealRect.width / 2,
+          sealRect.top + sealRect.height / 2,
+          36
+        );
+
+        // Freeze current float transform without snapping
+        const computedTransform = window.getComputedStyle(stageWrapper).transform;
+        stageWrapper.classList.remove('envelope-idle-float');
+        stageWrapper.style.transform = computedTransform !== 'none' ? computedTransform : 'translate3d(0, 0, 0)';
+
+        // 1. Fade top and bottom prompts smoothly (0ms -> 420ms)
+        trackAnim(headerPrompt.animate(
+          [{ opacity: 1, transform: 'translate3d(0,0,0)' }, { opacity: 0, transform: 'translate3d(0,-12px,0)' }],
+          { duration: 420, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' }
+        ));
+        trackAnim(footerPrompt.animate(
+          [{ opacity: 1, transform: 'translate3d(0,0,0)' }, { opacity: 0, transform: 'translate3d(0,12px,0)' }],
+          { duration: 420, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' }
+        ));
+
+        // 2. Wax seal lifts & dissolves gently (0ms -> 480ms)
+        sealBtn.style.pointerEvents = 'none';
+        trackAnim(sealBtn.animate(
+          [
+            { transform: 'translate3d(-50%, -50%, 0) scale(1)', opacity: 1 },
+            { transform: 'translate3d(-50%, -58%, 0) scale(1.16)', opacity: 0 }
+          ],
+          { duration: 480, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' }
+        ));
+
+        // 3. Gold-lined crimson top flap unfolds in 3D (220ms -> 1140ms)
+        trackAnim(topFlap.animate(
+          [
+            { transform: 'rotateX(0deg)' },
+            { transform: 'rotateX(180deg)' }
+          ],
+          { duration: 920, delay: 220, easing: 'cubic-bezier(0.25, 0.9, 0.3, 1)', fill: 'forwards' }
+        ));
+
+        // Tuck open flap behind card once past 90 degrees
+        setTimeout(() => {
+          if (isAnimating) topFlap.style.zIndex = '10';
+        }, 680);
+
+        // 4. Cream cotton invitation card slides smoothly upward out of the open V-pocket (760ms -> 1780ms)
+        slidingCard.style.visibility = 'visible';
+        trackAnim(slidingCard.animate(
+          [
+            { transform: 'translate3d(0, 14px, 0) scale(0.95)', opacity: 0, offset: 0 },
+            { transform: 'translate3d(0, -12px, 8px) scale(0.98)', opacity: 1, offset: 0.24 },
+            { transform: 'translate3d(0, -155px, 24px) scale(1.06)', opacity: 1, offset: 1 }
+          ],
+          { duration: 1020, delay: 760, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'forwards' }
+        ));
+
+        // 5. Envelope shell glides down while full cream invitation expands seamlessly into place (1600ms -> 2520ms)
+        trackAnim(stageWrapper.animate(
+          [
+            { transform: stageWrapper.style.transform, opacity: 1 },
+            { transform: 'translate3d(0, 28vh, -24px) scale(0.95)', opacity: 0 }
+          ],
+          { duration: 920, delay: 1600, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' }
+        ));
+
+        mainWrapper.classList.remove('card-entering');
+        trackAnim(mainWrapper.animate(
+          [
+            { opacity: 0, transform: 'scale(0.84) translate3d(0, -20px, 0)' },
+            { opacity: 1, transform: 'scale(1) translate3d(0, 0, 0)' }
+          ],
+          { duration: 960, delay: 1640, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'forwards' }
+        ));
+
+        const overlayFade = trackAnim(overlay.animate(
+          [
+            { opacity: 1 },
+            { opacity: 0 }
+          ],
+          { duration: 760, delay: 1880, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' }
+        ));
+
+        overlayFade.onfinish = () => {
+          overlay.classList.add('hidden-overlay');
+          document.body.classList.remove('overflow-hidden');
+          isAnimating = false;
+        };
+      }
+
+      function replayEnvelopeAnimation() {
+        if (isAnimating) return;
+        cancelAllAnimations();
+
+        window.scrollTo({ top: 0, behavior: 'instant' });
+        document.body.classList.add('overflow-hidden');
+
+        topFlap.style.zIndex = '26';
+        slidingCard.style.visibility = 'hidden';
+        sealBtn.style.pointerEvents = 'auto';
+        stageWrapper.style.transform = '';
+        stageWrapper.classList.add('envelope-idle-float');
+
+        mainWrapper.classList.add('card-entering');
+        overlay.classList.remove('hidden-overlay');
+      }
+
+      sealBtn.addEventListener('click', openWeddingEnvelope);
+      textBtn.addEventListener('click', openWeddingEnvelope);
+      stageWrapper.addEventListener('click', openWeddingEnvelope);
+      replayBtn.addEventListener('click', replayEnvelopeAnimation);
+    })();
+
+    // ---------------------------------------------------------
+    // 7. TRILINGUAL DU'A COLLECTION & 3D CARD-FLIP ANIMATION
+    // ---------------------------------------------------------
+    const weddingDuas = [
+      {
+        arabic: "بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
+        transliteration: "“BarakAllahu laka wa baraka ‘alayka wa jama’a baynakuma fi khayr.”",
+        en: {
+          category: "Prophetic Sunnah Nikah Du'a",
+          meaning: "May Allah bless you, shower His blessings upon you both, and unite you together in all that is good."
+        },
+        hi: {
+          category: "सुन्नत-ए-नबवी की निकाह दुआ",
+          meaning: "अल्लाह तुम्हें बरकत दे, तुम दोनों पर अपनी रहमतें नाज़िल फ़रमाए और तुम्हें हर भलाई में एक साथ जोड़े रखे।"
+        },
+        ur: {
+          category: "مسنون دعائے نکاح",
+          meaning: "اللہ تمہیں برکت دے، تم دونوں پر اپنی برکتیں نازل فرمائے اور تمہیں ہر بھلائی میں جمع رکھے۔"
+        }
+      },
+      {
+        arabic: "اللَّهُمَّ اجْعَلْ بَيْنَهُمَا مَوَدَّةً وَرَحْمَةً وَسَكِينَةً",
+        transliteration: "“Allahummaj’al baynahuma mawaddatan wa rahmatan wa sakinah.”",
+        en: {
+          category: "Du'a for Sakinah, Mawaddah & Rahmah",
+          meaning: "O Allah, place enduring love, tender mercy, and serene tranquility between Laiba and Faizan."
+        },
+        hi: {
+          category: "मोहब्बत, रहमत और सुकून की दुआ",
+          meaning: "ऐ अल्लाह, लाइबा और फ़ैज़ान के दरमियान अटूट मोहब्बत, नरमदिली और दिली सुकून अता फ़रमा।"
+        },
+        ur: {
+          category: "محبت، رحمت اور سکون کی دعا",
+          meaning: "اے اللہ! لائبہ اور فیضان کے درمیان دائمی محبت، رحمت اور قلبی سکون پیدا فرما۔"
+        }
+      },
+      {
+        arabic: "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ",
+        transliteration: "“Rabbana hab lana min azwajina wa dhurriyyatina qurrata a’yun.”",
+        en: {
+          category: "Qur'anic Prayer for Righteous Companionship",
+          meaning: "Our Lord, grant them in their spouses and offspring the comfort and joy of their eyes."
+        },
+        hi: {
+          category: "नेक जीवनसाथी और औलाद की क़ुरआनी दुआ",
+          meaning: "ऐ हमारे रब, इन्हें इनके जीवनसाथी और आने वाली नस्लों से आँखों की ठंडक और ख़ुशी अता फ़रमा।"
+        },
+        ur: {
+          category: "نیک رفاقت کی قرآنی دعا",
+          meaning: "اے ہمارے رب! ہمیں ہمارے جیون ساتھیوں اور اولاد کی طرف سے آنکھوں کی ٹھنڈک عطا فرما۔"
+        }
+      },
+      {
+        arabic: "اللَّهُمَّ بَارِكْ لَهُمَا فِي بَيْتِهِمَا وَارْزُقْهُمَا السَّعَادَةَ الدَّائِمَةَ",
+        transliteration: "“Allahumma barik lahuma fi baytihima warzuqhumas-sa’adatad-da’imah.”",
+        en: {
+          category: "Blessing of Barakah in Their Home",
+          meaning: "O Allah, fill their home with abundance, light, gratitude, and everlasting happiness."
+        },
+        hi: {
+          category: "घर में बरकत और ख़ुशहाली की दुआ",
+          meaning: "ऐ अल्लाह, इनके घर को नूर, शुक्रगुज़ारी, बरकत और हमेशा रहने वाली ख़ुशियों से भर दे।"
+        },
+        ur: {
+          category: "گھر میں برکت و خوشحالی کی دعا",
+          meaning: "اے اللہ! ان کے گھر کو برکت، نور، شکر گزاری اور دائمی سعادتوں سے معمور فرما۔"
+        }
+      },
+      {
+        arabic: "اللَّهُمَّ أَلِّفْ بَيْنَ قُلُوبِهِمَا وَأَصْلِحْ ذَاتَ بَيْنِهِمَا",
+        transliteration: "“Allahumma allif bayna qulubihima wa aslih dhata baynihima.”",
+        en: {
+          category: "Prayer for Mutual Patience & Kindness",
+          meaning: "O Allah, unite their hearts in harmony and keep their bond strong through every season of life."
+        },
+        hi: {
+          category: "दिलों के मेल और हम-आहंगी की दुआ",
+          meaning: "ऐ अल्लाह, इन दोनों के दिलों को आपस में जोड़ दे और ज़िंदगी के हर मोड़ पर इनके रिश्ते को मज़बूत रख।"
+        },
+        ur: {
+          category: "دلوں کی الفت اور ہم آہنگی کی دعا",
+          meaning: "اے اللہ! ان دونوں کے دلوں میں الفت پیدا فرما اور زندگی کے ہر موسم میں ان کے رشتے کو مضبوط رکھ۔"
+        }
+      },
+      {
+        arabic: "اللَّهُمَّ اجْمَعْهُمَا فِي الدُّنْيَا عَلَى طَاعَتِكَ وَفِي الْآخِرَةِ فِي جَنَّتِكَ",
+        transliteration: "“Allahummajma’huma fid-dunya ‘ala ta’atika wa fil-akhirati fi jannatik.”",
+        en: {
+          category: "Blessing of Faith & Togetherness in Jannah",
+          meaning: "O Allah, keep them united in Your obedience in this world and reunite them in Your eternal Paradise."
+        },
+        hi: {
+          category: "दुनिया और जन्नत में साथ रहने की दुआ",
+          meaning: "ऐ अल्लाह, दुनिया में इन्हें अपनी इबादत पर एक साथ रख और आख़िरत में अपनी जन्नत में भी इनका साथ बनाए रख।"
+        },
+        ur: {
+          category: "دنیا و آخرت میں رفاقت کی دعا",
+          meaning: "اے اللہ! دنیا میں انہیں اپنی اطاعت پر متحد رکھ اور آخرت میں اپنی جنت میں بھی ان کا ساتھ نصیب فرما۔"
+        }
+      },
+      {
+        arabic: "اللَّهُمَّ احْفَظْهُمَا بِحِفْظِكَ وَأَدِمْ عَلَيْهِمَا نِعَمَكَ",
+        transliteration: "“Allahummahfadh-huma bihifdhika wa adim ‘alayhima ni’amak.”",
+        en: {
+          category: "Du'a for Protection & Prosperity",
+          meaning: "O Allah, protect Laiba and Faizan under Your divine care and perpetuate Your countless favors upon them."
+        },
+        hi: {
+          category: "हिफ़ाज़त और नेमतों की दुआ",
+          meaning: "ऐ अल्लाह, लाइबा और फ़ैज़ान को अपनी ख़ास हिफ़ाज़त में रख और उन पर अपनी बेशुमार नेमतें हमेशा क़ायम रख।"
+        },
+        ur: {
+          category: "حفاظت اور نعمتوں کے دوام کی دعا",
+          meaning: "اے اللہ! لائبہ اور فیضان کو اپنی خاص حفاظت میں رکھ اور ان پر اپنی بے شمار نعمتیں ہمیشہ قائم رکھ۔"
+        }
+      },
+      {
+        arabic: "اللَّهُمَّ اجْعَلْ هَذَا الزَّوَاجَ مَيْمُونًا مُبَارَكًا مَلِيئًا بِالْخَيْرِ",
+        transliteration: "“Allahummaj’al hadhaz-zawaja maymunan mubarakan mali’an bil-khayr.”",
+        en: {
+          category: "Prayer for Joyful Union of Both Families",
+          meaning: "O Allah, make this marriage auspicious, deeply blessed, and a source of joy for the Irfan and Khan families."
+        },
+        hi: {
+          category: "दोनों परिवारों की ख़ुशी और बरकत की दुआ",
+          meaning: "ऐ अल्लाह, इस विवाह को बेहद मुबारक और इरफ़ान व ख़ान परिवारों के लिए ख़ुशियों का ज़रिया बना दे।"
+        },
+        ur: {
+          category: "دونوں خاندانوں کی مسرت و برکت کی دعا",
+          meaning: "اے اللہ! اس نکاح کو نہایت بابرکت اور عرفان و خان خاندانوں کے لیے دائمی خوشیوں کا ذریعہ بنا۔"
+        }
+      }
+    ];
+
+    let currentDuaIndex = 0;
+    let duasRecitedCount = 1;
+    let hasRecitedMultiple = false;
+    let isDuaAnimating = false;
+
+    const reciteDuaBtn = document.getElementById('reciteDuaBtn');
+    const duaDisplayCard = document.getElementById('duaDisplayCard');
+    const duaGoldSheen = document.getElementById('duaGoldSheen');
+    const duaCategoryBadge = document.getElementById('duaCategoryBadge');
+    const duaArabicText = document.getElementById('duaArabicText');
+    const duaTransliterationText = document.getElementById('duaTransliterationText');
+    const duaMeaningText = document.getElementById('duaMeaningText');
+    const duaRecitedCounter = document.getElementById('duaRecitedCounter');
+
+    function renderDuaText(index, lang) {
+      const dua = weddingDuas[index];
+      const localized = dua[lang] || dua.en;
+      duaCategoryBadge.textContent = localized.category;
+      duaArabicText.textContent = dua.arabic;
+      duaTransliterationText.textContent = dua.transliteration;
+      duaMeaningText.textContent = localized.meaning;
+    }
+
+    reciteDuaBtn.addEventListener('click', function () {
+      if (isDuaAnimating) return;
+      isDuaAnimating = true;
+
+      let nextIndex = currentDuaIndex;
+      while (nextIndex === currentDuaIndex && weddingDuas.length > 1) {
+        nextIndex = Math.floor(Math.random() * weddingDuas.length);
+      }
+      currentDuaIndex = nextIndex;
+      duasRecitedCount++;
+      hasRecitedMultiple = true;
+
+      // Harmonic harp chime & 4-point gold star burst
+      playChimeEffect([523.25, 659.25, 783.99, 1046.5]);
+      const btnRect = reciteDuaBtn.getBoundingClientRect();
+      triggerGoldSparkleBurst(btnRect.left + btnRect.width / 2, btnRect.top + btnRect.height / 2, 34);
+
+      // Warm gold glow pulse & sheen sweep
+      duaDisplayCard.classList.remove('dua-card-pulse');
+      void duaDisplayCard.offsetWidth;
+      duaDisplayCard.classList.add('dua-card-pulse');
+
+      duaGoldSheen.classList.remove('sweep-active');
+      void duaGoldSheen.offsetWidth;
+      duaGoldSheen.classList.add('sweep-active');
+
+      // Stage 1: 3D RotateY Turn Out (90deg)
+      duaDisplayCard.classList.add('flip-turn-out');
+
+      setTimeout(() => {
+        // Swap localized Du'a content while card is edge-on at 90deg
+        renderDuaText(currentDuaIndex, currentLang);
+        const dict = i18nStrings[currentLang];
+        duaRecitedCounter.textContent = dict.duaCounterFormat(duasRecitedCount);
+
+        // Stage 2: Snap instantly to -90deg and smoothly rotate back to 0deg
+        duaDisplayCard.classList.remove('flip-turn-out');
+        duaDisplayCard.classList.add('flip-turn-in');
+
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            duaDisplayCard.classList.remove('flip-turn-in');
+          });
+        });
+
+        setTimeout(() => {
+          isDuaAnimating = false;
+        }, 650);
+      }, 340);
+    });
+
+    // ---------------------------------------------------------
+    // 8. LANGUAGE SWITCHER ENGINE (EN / HI / UR)
+    // ---------------------------------------------------------
+    function setLanguage(lang, silent = false) {
+      if (!i18nStrings[lang]) return;
+      currentLang = lang;
+      const dict = i18nStrings[lang];
+
+      // Update HTML lang and direction (RTL for Urdu, LTR for English/Hindi)
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ur' ? 'rtl' : 'ltr';
+
+      // Update active pill button styles
+      document.querySelectorAll('.lang-pill').forEach((btn) => {
+        const btnLang = btn.getAttribute('data-lang-btn');
+        if (btnLang === lang) {
+          btn.classList.add('bg-crimsonRoyal', 'text-goldBright', 'shadow-sm');
+          btn.classList.remove('text-crimsonDark', 'hover:text-crimsonRoyal');
+        } else {
+          btn.classList.remove('bg-crimsonRoyal', 'text-goldBright', 'shadow-sm');
+          btn.classList.add('text-crimsonDark', 'hover:text-crimsonRoyal');
+        }
+      });
+
+      // Translate all tagged DOM nodes
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] && typeof dict[key] === 'string') {
+          el.textContent = dict[key];
+        }
+      });
+
+      // Update current Du'a card & counter in the newly selected language
+      renderDuaText(currentDuaIndex, lang);
+      duaRecitedCounter.textContent = hasRecitedMultiple
+        ? dict.duaCounterFormat(duasRecitedCount)
+        : dict.duaCounterInitial;
+
+      if (!silent) {
+        showToast(dict.toastLangChanged);
+      }
+    }
+
+    // Initialize default English strings cleanly
+    setLanguage('en', true);
+
+    // ---------------------------------------------------------
+    // 9. TOAST NOTIFICATION BANNER
+    // ---------------------------------------------------------
+    function showToast(msg) {
+      const banner = document.getElementById('toastBanner');
+      const msgSpan = document.getElementById('toastMessage');
+      msgSpan.textContent = msg;
+      banner.classList.remove('opacity-0', 'translate-y-2');
+      banner.classList.add('opacity-100', 'translate-y-0');
+
+      clearTimeout(banner._hideTimeout);
+      banner._hideTimeout = setTimeout(() => {
+        banner.classList.remove('opacity-100', 'translate-y-0');
+        banner.classList.add('opacity-0', 'translate-y-2');
+      }, 3000);
+    }
+  </script>
+</body>
+</html>
